@@ -137,6 +137,21 @@ button{font-family:inherit}
 .sv-dots i:nth-child(2){animation-delay:.15s}.sv-dots i:nth-child(3){animation-delay:.3s}
 @keyframes svb{0%,80%,100%{opacity:.25}40%{opacity:1}}
 
+/* AI suhbat: markdown, harakatlar, hisoblagich */
+.sv-md>*:first-child{margin-top:0}.sv-md>*:last-child{margin-bottom:0}
+.sv-md p{margin:.45rem 0}.sv-md ul,.sv-md ol{margin:.45rem 0;padding-left:1.3rem}.sv-md li{margin:.15rem 0}
+.sv-md h4{margin:.8rem 0 .3rem;font:700 .9rem var(--sans);color:var(--gold);text-transform:uppercase;letter-spacing:.04em}
+.sv-md code{font:600 .88em ui-monospace,SFMono-Regular,Consolas,monospace;background:color-mix(in srgb,var(--ink) 10%,transparent);padding:.1em .35em;border-radius:6px}
+.sv-code{margin:.5rem 0;padding:.7rem .9rem;overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg);font:500 .85rem/1.55 ui-monospace,SFMono-Regular,Consolas,monospace}
+.sv-cut{color:var(--gold);font-size:.85rem}
+.sv-msg.live .sv-md>*:last-child::after{content:"▍";margin-left:2px;color:var(--gold);animation:svc 1s steps(2) infinite}
+@keyframes svc{50%{opacity:0}}
+.sv-act{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.55rem}
+.sv-mini{border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--mute);padding:.3rem .65rem;cursor:pointer;font:600 .78rem var(--sans)}
+.sv-mini:hover{border-color:var(--gold);color:var(--ink)}
+.sv-count,.sv-quota{color:var(--mute);font:600 .78rem var(--sans)}.sv-quota{margin-left:auto}
+.sv-msg.assistant{align-self:flex-start;min-width:0;overflow-wrap:anywhere}
+
 /* AXIOMATRIX Abstract Algebra module */
 #ax-algebra-overlay{position:fixed;inset:0;z-index:99999;background:rgba(2,6,23,.88);backdrop-filter:blur(8px);display:none;overflow:auto;padding:22px;box-sizing:border-box}
 #ax-algebra-overlay.open{display:block}
@@ -187,6 +202,17 @@ button{font-family:inherit}
 #ad-app .ax-field select:focus{border-color:#38bdf8;box-shadow:0 0 0 3px #38bdf822}
 #ad-app .ax-btn:focus-visible,#ad-app .ax-tab:focus-visible,#ad-app .ax-close:focus-visible{outline:2px solid #fbbf24;outline-offset:2px}
 @media(max-width:720px){#ad-overlay{padding:7px}#ad-app{min-height:calc(100vh - 14px);border-radius:14px}}
+/* Harmonic Analysis (Blok 4) */
+#ha-overlay{position:fixed;inset:0;z-index:99999;background:rgba(2,6,23,.88);backdrop-filter:blur(8px);display:none;overflow:auto;padding:22px;box-sizing:border-box}
+#ha-overlay.open{display:block}
+#ha-app{max-width:1180px;min-height:calc(100vh - 44px);margin:0 auto;background:#0f172a;color:#e2e8f0;border:1px solid #334155;border-radius:22px;box-shadow:0 24px 90px #0009;overflow:hidden;font-family:Inter,Arial,sans-serif}
+#ha-app *{box-sizing:border-box}
+#ha-app .ax-field select{width:100%;background:#0b1729;color:#fff;border:1px solid #3a5675;border-radius:9px;padding:11px 12px;font-size:15px;outline:none}
+#ha-app .ax-field select:focus{border-color:#38bdf8;box-shadow:0 0 0 3px #38bdf822}
+#ha-app .ax-btn:focus-visible,#ha-app .ax-tab:focus-visible,#ha-app .ax-close:focus-visible{outline:2px solid #fbbf24;outline-offset:2px}
+#ha-app .ha-sep{margin:18px 0 4px;color:#7dd3fc;font:700 11px/1 Inter,Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+@media(max-width:720px){#ha-overlay{padding:7px}#ha-app{min-height:calc(100vh - 14px);border-radius:14px}}
+
 
 
 /* TEST TOPSHIRIQLARI — alohida dizayn, boshqa bo‘limlarga ta’sir qilmaydi */
@@ -258,6 +284,226 @@ button{font-family:inherit}
 #test .ax-stat small{color:#93accd}
 #test .ax-table{border:1px solid #314b6b;border-radius:10px;overflow:auto}#test .ax-table-head,#test .ax-table-row{display:grid;grid-template-columns:1fr .7fr 1.2fr;gap:10px;padding:11px;border-bottom:1px solid #263d5a;color:#dce9ff}#test .ax-table-head{font-weight:850;background:#10233d}
 #test .ax-test-taking{margin-top:20px;padding:18px;background:#0a1a30;border:1px solid #456487;border-radius:13px}#test .ax-question{border:1px solid #314b6b;border-radius:10px;margin:12px 0;padding:12px}#test .ax-question legend{font-weight:800;color:#f2f6ff;padding:0 5px}#test .ax-option{display:block;padding:9px;border-radius:7px;color:#dce9ff}#test .ax-option:hover{background:#18314f}#test .ax-countdown{font-weight:850;color:#8dd8ff;margin:8px 0 14px}#test .ax-result-card{margin-top:18px;padding:20px;text-align:center;background:#0a1a30;border:1px solid #367ca8;border-radius:12px}#test .ax-result-card strong{font-size:1.7rem;color:#8dd8ff}#test .ax-error{color:#ffc5cf}
+
+/* OLIY MATEMATIK ANALIZ — yangi amaliy modul */
+#oma-overlay{position:fixed;inset:0;z-index:100000;background:rgba(2,6,23,.9);backdrop-filter:blur(9px);display:none;overflow:auto;padding:22px;box-sizing:border-box}
+#oma-overlay.open{display:block}
+#oma-app{max-width:1220px;min-height:calc(100vh - 44px);margin:0 auto;background:#0b1629;color:#e5eefc;border:1px solid #294765;border-radius:22px;box-shadow:0 26px 90px #000b;overflow:hidden;font-family:Inter,Arial,sans-serif}
+#oma-app *{box-sizing:border-box}
+#oma-app .oma-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 26px;background:radial-gradient(circle at 85% 0%,#12476b 0,transparent 42%),linear-gradient(120deg,#08172c,#102b49);border-bottom:1px solid #294765}
+#oma-app .oma-kicker{font-size:11px;letter-spacing:2px;color:#67d8f5;text-transform:uppercase;font-weight:800}
+#oma-app .oma-title{font-size:clamp(23px,3vw,34px);font-weight:850;margin:5px 0;color:#f0f8ff}
+#oma-app .oma-subtitle{font-size:13px;color:#a9c1dc;line-height:1.5}
+#oma-app .oma-close{border:1px solid #38bdf8;background:#123653;color:#e0f2fe;border-radius:11px;padding:11px 15px;font-weight:800;cursor:pointer;white-space:nowrap}
+#oma-app .oma-body{padding:20px 24px}
+#oma-app .oma-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:17px}
+#oma-app .oma-tab{border:1px solid #31516f;background:#142943;color:#c9d9ed;border-radius:11px;padding:10px 14px;cursor:pointer;font-weight:750;transition:.2s}
+#oma-app .oma-tab:hover{border-color:#38bdf8;transform:translateY(-1px)}
+#oma-app .oma-tab.active{background:linear-gradient(135deg,#0876ad,#0e9ac2);border-color:#38bdf8;color:white;box-shadow:0 8px 22px #0284c744}
+#oma-app .oma-panel{display:none;background:linear-gradient(145deg,#13253d,#0d1b30);border:1px solid #294765;border-radius:17px;padding:20px}
+#oma-app .oma-panel.active{display:block;animation:omaIn .25s ease}
+@keyframes omaIn{from{opacity:.4;transform:translateY(6px)}to{opacity:1;transform:none}}
+#oma-app .oma-panel h3{margin:0 0 7px;font-size:19px;color:#eaf6ff}
+#oma-app .oma-desc{margin:0 0 16px;color:#9fb8d2;font-size:13px;line-height:1.6}
+#oma-app .oma-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#oma-app .oma-field{display:flex;flex-direction:column;gap:6px;color:#bcd0e5;font-size:12px;font-weight:750}
+#oma-app .oma-field input,#oma-app .oma-field select{width:100%;min-width:0;background:#071426;color:#f5f9ff;border:1px solid #3a5878;border-radius:10px;padding:12px;font:500 14px Inter,Arial,sans-serif;outline:none}
+#oma-app .oma-field input:focus,#oma-app .oma-field select:focus{border-color:#38bdf8;box-shadow:0 0 0 3px #38bdf822}
+#oma-app .oma-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
+#oma-app .oma-btn{border:1px solid #168dc3;background:linear-gradient(135deg,#0876ad,#0b9ac7);color:#fff;border-radius:10px;padding:11px 16px;font-weight:800;cursor:pointer}
+#oma-app .oma-btn.secondary{background:#1a304b;border-color:#45617e;color:#d9eaff}
+#oma-app .oma-btn:hover{filter:brightness(1.13);transform:translateY(-1px)}
+#oma-app .oma-output{margin-top:15px;min-height:104px;white-space:pre-wrap;overflow-wrap:anywhere;background:#061222;border:1px solid #29435f;border-radius:12px;padding:15px;color:#d9edff;font:13px/1.75 ui-monospace,SFMono-Regular,Consolas,monospace}
+#oma-app .oma-canvas{display:block;width:100%;height:310px;margin-top:14px;background:#061222;border:1px solid #29435f;border-radius:12px}
+#oma-app .oma-note{margin-top:10px;color:#8faac7;font-size:12px;line-height:1.55}
+#oma-app .oma-pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#123d59;border:1px solid #28698c;color:#aee8ff;font-size:11px;font-weight:800;margin:0 5px 8px 0}
+@media(max-width:760px){#oma-overlay{padding:7px}#oma-app{min-height:calc(100vh - 14px);border-radius:14px}#oma-app .oma-head{padding:16px;align-items:flex-start}#oma-app .oma-body{padding:13px}#oma-app .oma-grid{grid-template-columns:1fr 1fr}#oma-app .oma-panel{padding:14px}#oma-app .oma-canvas{height:250px}}
+@media(max-width:440px){#oma-app .oma-grid{grid-template-columns:1fr}#oma-app .oma-close{padding:8px 10px;font-size:12px}}
+
+
+/* GEOMETRIK STRUKTURALAR — interaktiv amaliy laboratoriya */
+#gstr-overlay{position:fixed;inset:0;z-index:100000;background:rgba(2,6,23,.9);backdrop-filter:blur(9px);display:none;overflow:auto;padding:clamp(7px,2vw,22px)}
+#gstr-overlay.open{display:block}
+#gstr-app{max-width:1220px;min-height:calc(100vh - 44px);margin:0 auto;background:#0b1730;color:#e7f2ff;border:1px solid #315273;border-radius:22px;overflow:hidden;box-shadow:0 25px 90px #000a;font-family:Inter,Arial,sans-serif}
+#gstr-app *{box-sizing:border-box}
+.gstr-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;background:radial-gradient(circle at 80% 0%,#164b70 0,transparent 42%),linear-gradient(120deg,#08162c,#102b4a);border-bottom:1px solid #294c6c}
+.gstr-kicker{font-size:11px;letter-spacing:2px;color:#67d9ff;text-transform:uppercase;font-weight:800}
+.gstr-title{font-size:clamp(22px,3vw,32px);font-weight:850;margin:5px 0;color:#f0f8ff}
+.gstr-sub{font-size:13px;color:#a9c4df;line-height:1.5}
+.gstr-close{border:1px solid #4eb9e8;background:#123653;color:#eaf8ff;border-radius:11px;padding:10px 15px;font-weight:800;cursor:pointer;white-space:nowrap}
+.gstr-body{padding:20px 24px}
+.gstr-intro{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.gstr-pill{border:1px solid #315878;background:#102945;color:#bdeaff;border-radius:999px;padding:7px 11px;font-size:12px;font-weight:700}
+.gstr-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.gstr-tab{border:1px solid #31506e;background:#142944;color:#cbdced;border-radius:10px;padding:10px 13px;cursor:pointer;font-weight:750}
+.gstr-tab.active{background:linear-gradient(135deg,#0876ad,#0891b2);border-color:#38bdf8;color:white;box-shadow:0 8px 22px #0284c744}
+.gstr-panel{display:none;background:#11243c;border:1px solid #2b4968;border-radius:17px;padding:18px}
+.gstr-panel.active{display:block;animation:gstrIn .22s ease}
+@keyframes gstrIn{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}
+.gstr-panel h3{margin:0 0 6px;font-size:19px;color:#e7f6ff}
+.gstr-desc{margin:0 0 16px;color:#9fb8d2;font-size:13px;line-height:1.55}
+.gstr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gstr-field{display:flex;flex-direction:column;gap:6px;color:#c6d8eb;font-size:13px;font-weight:700}
+.gstr-field input,.gstr-field select{width:100%;background:#07162a;color:#f4f9ff;border:1px solid #3a5b7d;border-radius:9px;padding:11px 12px;font-size:15px;outline:none;min-width:0}
+.gstr-field input:focus,.gstr-field select:focus{border-color:#38bdf8;box-shadow:0 0 0 3px #38bdf822}
+.gstr-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.gstr-btn{background:linear-gradient(135deg,#0876ad,#0891b2);border:1px solid #1594d1;color:white;border-radius:10px;padding:10px 15px;cursor:pointer;font-weight:800}
+.gstr-btn.secondary{background:#203b59;border-color:#496987}
+.gstr-result{margin-top:15px;min-height:66px;padding:14px;border:1px solid #31506e;border-radius:12px;background:#071629;color:#d9efff;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.7 ui-monospace,Consolas,monospace}
+.gstr-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.85fr);gap:14px;align-items:stretch}
+.gstr-visual{border:1px solid #2d4c6d;border-radius:14px;background:linear-gradient(145deg,#08182c,#0d2742);min-height:260px;display:grid;place-items:center;padding:10px;overflow:hidden}
+.gstr-visual svg{width:100%;height:auto;max-height:340px}
+.gstr-note{color:#89a8c7;font-size:12px;line-height:1.5;margin-top:10px}
+@media(max-width:760px){#gstr-overlay{padding:7px}#gstr-app{min-height:calc(100vh - 14px);border-radius:14px}.gstr-head{padding:15px;align-items:flex-start}.gstr-body{padding:14px}.gstr-grid{grid-template-columns:1fr 1fr}.gstr-layout{grid-template-columns:1fr}.gstr-visual{min-height:210px}}
+@media(max-width:460px){.gstr-grid{grid-template-columns:1fr}.gstr-close{padding:8px 10px;font-size:12px}.gstr-tab{font-size:12px;padding:9px 10px}}
+
+</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style id="axiomatrix-pro-design">
+/* ===================== AXIOMATRIX · PROFESSIONAL DIZAYN QATLAMI =====================
+   Faqat ko‘rinish. Mavjud funksiya, id, class va handlerlar o‘zgarmagan. Qorong‘i/yorug‘ mavzuni qo‘llab-quvvatlaydi. */
+:root{
+  --mf-card:color-mix(in srgb,var(--bg2) 62%,transparent);
+  --mf-card2:color-mix(in srgb,var(--bg2) 88%,transparent);
+  --mf-shadow:0 22px 46px -26px rgba(0,0,0,.95);
+  --mf-glass-line:color-mix(in srgb,var(--ink) 14%,transparent);
+  --mf-a:#00c9a7;--mf-b:var(--blue);--mf-c:#8b5cf6;
+  --mf-font:"Inter","Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mf-head:"Space Grotesk","Instrument Sans",system-ui,sans-serif;
+}
+:root[data-theme=light]{--mf-shadow:0 22px 46px -26px rgba(20,33,61,.45)}
+@media (prefers-color-scheme:light){:root:not([data-theme=dark]){--mf-shadow:0 22px 46px -26px rgba(20,33,61,.45)}}
+html body{font-family:var(--mf-font)}
+html body *::-webkit-scrollbar{width:10px;height:10px}
+html body *::-webkit-scrollbar-track{background:transparent}
+html body *::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--mute) 45%,transparent);border-radius:10px;border:2px solid transparent;background-clip:padding-box}
+html body *::-webkit-scrollbar-thumb:hover{background:var(--blue);background-clip:padding-box}
+
+/* umumiy: fon yorug‘lik dog‘lari va suzuvchi belgilar */
+.mf-glow{position:fixed;z-index:0;pointer-events:none;border-radius:50%;filter:blur(90px);opacity:.42;animation:mfFloat 16s ease-in-out infinite alternate}
+.mf-glow.a{width:52vmax;height:52vmax;left:-16vmax;top:-20vmax;background:radial-gradient(circle,var(--blue),transparent 65%)}
+.mf-glow.b{width:46vmax;height:46vmax;right:-14vmax;bottom:-18vmax;background:radial-gradient(circle,var(--gold),transparent 65%);animation-delay:-7s;opacity:.26}
+.mf-glow.c{width:28vmax;height:28vmax;right:14vw;top:-8vmax;background:radial-gradient(circle,#8b5cf6,transparent 65%);animation-delay:-3s;opacity:.2}
+@keyframes mfFloat{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(4vmax,3vmax,0) scale(1.12)}}
+html body .glyphs{opacity:.28}
+html body .glyphs span{animation:mfDrift 15s ease-in-out infinite alternate;will-change:transform}
+html body .glyphs span:nth-child(2n){animation-duration:19s;animation-delay:-5s}
+html body .glyphs span:nth-child(3n){animation-duration:23s;animation-delay:-9s;animation-direction:alternate-reverse}
+html body .glyphs span:nth-child(5n){animation-duration:17s;animation-delay:-3s}
+@keyframes mfDrift{from{transform:translate3d(0,0,0) rotate(-4deg)}to{transform:translate3d(18px,-34px,0) rotate(6deg)}}
+html body .page.active{animation:mfFade .5s ease both}
+@keyframes mfFade{from{opacity:0}}
+@keyframes mfUp{from{opacity:0;transform:translateY(24px)}}
+@keyframes mfDown{from{opacity:0;transform:translateY(-100%)}}
+
+/* ---------- BOSH SAHIFA ---------- */
+.mf-bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+html body #home{justify-content:flex-start;padding:calc(64px + clamp(1.2rem,4vh,2.6rem)) 1.25rem 2.4rem;gap:clamp(.9rem,2.4vh,1.5rem)}
+html body #home::before,html body #home::after{content:"";flex:1 0 0}
+html body #home>*{position:relative;z-index:1}
+html body #home>.mf-bg{position:fixed;z-index:0}
+html body #home>.mf-nav{position:fixed}
+
+.mf-nav{top:env(safe-area-inset-top,0px);left:0;right:0;height:64px;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:0 4.6rem 0 clamp(16px,4vw,48px);text-align:left;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 86%,transparent),color-mix(in srgb,var(--bg) 52%,transparent));
+  backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--mf-glass-line);animation:mfDown .7s cubic-bezier(.2,.8,.2,1) both}
+.mf-brand{display:flex;align-items:center;gap:11px;color:var(--ink);text-decoration:none;font:800 17px/1 var(--mf-head);letter-spacing:.16em}
+.mf-brand .x{color:var(--gold);font-style:italic}
+.mf-orb{position:relative;flex:none;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d6e4ff,var(--blue) 48%,#122a74 100%);box-shadow:0 0 18px color-mix(in srgb,var(--blue) 70%,transparent)}
+.mf-orb::before,.mf-orb::after{content:"";position:absolute;inset:-6px -3px;border:1.5px solid color-mix(in srgb,var(--gold) 85%,transparent);border-radius:50%;transform:rotate(-24deg)}
+.mf-orb::after{transform:rotate(38deg);border-color:color-mix(in srgb,var(--mf-a) 85%,transparent)}
+.mf-links{display:flex;align-items:center;gap:4px}
+.mf-link{appearance:none;border:0;background:transparent;color:var(--mute);font:700 11.5px/1 var(--mf-font);letter-spacing:.13em;text-transform:uppercase;padding:10px 13px;border-radius:999px;cursor:pointer;transition:color .2s,background .2s}
+.mf-link:hover,.mf-link:focus-visible{color:var(--ink);background:color-mix(in srgb,var(--ink) 9%,transparent);outline:none}
+
+.mf-eyebrow{display:inline-block;align-self:center;font:700 11px/1 var(--mf-font);letter-spacing:.26em;color:var(--blue);padding:9px 16px;border:1px solid color-mix(in srgb,var(--blue) 45%,transparent);border-radius:999px;background:color-mix(in srgb,var(--blue) 10%,transparent);animation:mfUp .8s cubic-bezier(.2,.8,.2,1) both}
+html body #home .title{font:700 clamp(2.9rem,10.4vw,7rem)/.96 var(--mf-head);letter-spacing:-.035em;
+  background:linear-gradient(100deg,var(--ink) 0%,color-mix(in srgb,var(--blue) 72%,var(--ink)) 60%,var(--blue) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
+  filter:drop-shadow(0 10px 30px color-mix(in srgb,var(--blue) 30%,transparent))}
+html body #home .title .x{-webkit-text-fill-color:var(--gold);color:var(--gold);font-style:italic}
+.mf-sub{margin:0;color:var(--mute);font:500 clamp(.95rem,1.5vw,1.1rem)/1.6 var(--mf-font);animation:mfUp .8s .12s cubic-bezier(.2,.8,.2,1) both}
+.mf-sub b{display:inline-block;min-width:10ch;color:var(--ink);font-weight:700;transition:opacity .35s,transform .35s}
+.mf-sub b.out{opacity:0;transform:translateY(8px)}
+html body #home .rule{width:min(24rem,60%);background:linear-gradient(90deg,transparent,var(--gold),var(--blue),transparent)}
+html body #home .name{max-width:36rem;padding:14px 26px;border-radius:20px;border:1px solid var(--mf-glass-line);
+  background:var(--mf-card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--mf-shadow),inset 0 1px 0 color-mix(in srgb,var(--ink) 10%,transparent);
+  font:500 clamp(.92rem,1.7vw,1.05rem)/1.6 var(--mf-font);position:relative}
+html body #home .name::before{content:"";position:absolute;left:0;top:18%;bottom:18%;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--gold),var(--blue))}
+html body #home .name b{margin-top:.3rem;font:700 clamp(1.05rem,2vw,1.3rem)/1.3 var(--mf-head);letter-spacing:.01em}
+
+/* 4 ta tugma → shisha kartalar */
+html body #home .actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;width:min(1120px,100%);max-width:none;margin:0 auto}
+html body #home .actions .btn,html body #home .actions .btn.alt{
+  --c1:#3b6bff;--c2:#38bdf8;
+  position:relative;overflow:hidden;min-width:0;width:100%;min-height:112px;padding:18px 20px;
+  display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;align-content:center;align-items:center;column-gap:16px;row-gap:5px;
+  text-align:left;border-radius:20px;border:1px solid var(--mf-glass-line);
+  background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--c2) 22%,transparent),transparent 62%),var(--mf-card);
+  backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);
+  color:var(--ink);font:800 13.5px/1.25 var(--mf-font);letter-spacing:.1em;
+  box-shadow:var(--mf-shadow),inset 0 1px 0 color-mix(in srgb,var(--ink) 10%,transparent);
+  transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
+  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+  animation:mfUp .8s cubic-bezier(.2,.8,.2,1) both}
+html body #home .actions .btn::before{grid-column:1;grid-row:1/3;display:grid;place-items:center;width:52px;height:52px;border-radius:15px;
+  background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;font:700 22px/1 "Cambria Math","Times New Roman",serif;letter-spacing:0;
+  box-shadow:0 10px 24px -8px var(--c1),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .3s}
+html body #home .actions .btn::after{grid-column:2;grid-row:2;color:var(--mute);font:500 12px/1.4 var(--mf-font);letter-spacing:.01em;text-transform:none}
+html body #home .actions .btn:hover,html body #home .actions .btn.alt:hover{background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--c2) 26%,transparent),transparent 62%),var(--mf-card2);color:var(--ink);
+  transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-6px);border-color:var(--c2);
+  box-shadow:0 28px 52px -22px var(--c1),0 0 0 1px color-mix(in srgb,var(--c2) 55%,transparent),inset 0 1px 0 color-mix(in srgb,var(--ink) 14%,transparent)}
+html body #home .actions .btn:hover::before{transform:scale(1.08) rotate(-4deg)}
+html body #home .actions .btn:active{transform:translateY(-2px) scale(.99)}
+html body #home .actions .btn:nth-child(1){--c1:#2563eb;--c2:#38bdf8;animation-delay:.1s}
+html body #home .actions .btn:nth-child(1)::before{content:"∑"}
+html body #home .actions .btn:nth-child(1)::after{content:"Mavzular va o‘quv materiallari"}
+html body #home .actions .btn:nth-child(2){--c1:#059669;--c2:#00c9a7;animation-delay:.2s}
+html body #home .actions .btn:nth-child(2)::before{content:"ƒ(x)";font-size:17px}
+html body #home .actions .btn:nth-child(2)::after{content:"Mavzular bo‘yicha amaliy bloklar"}
+html body #home .actions .btn:nth-child(3){--c1:#7c3aed;--c2:#c084fc;animation-delay:.3s}
+html body #home .actions .btn:nth-child(3)::before{content:"✦"}
+html body #home .actions .btn:nth-child(3)::after{content:"Sun’iy intellekt vositalari"}
+html body #home .actions .btn:nth-child(4){--c1:#d97706;--c2:#f2b84b;animation-delay:.4s}
+html body #home .actions .btn:nth-child(4)::before{content:"✓"}
+html body #home .actions .btn:nth-child(4)::after{content:"Test topshiriqlari va natijalar"}
+
+@media (max-width:1000px){html body #home .actions{grid-template-columns:repeat(2,minmax(0,1fr))}.mf-links{display:none}}
+@media (max-width:560px){
+  html body #home .actions{grid-template-columns:1fr;gap:12px}
+  html body #home .actions .btn,html body #home .actions .btn.alt{min-height:88px;padding:14px 16px;min-width:0}
+  html body #home .actions .btn::before{width:44px;height:44px;font-size:19px}
+}
+@media (max-height:640px){.mf-sub,.mf-eyebrow{display:none}}
+
+/* ---------- ICHKI SAHIFALAR ---------- */
+html body .page:not(#test):not(#home) .page-title{font-family:var(--mf-head);letter-spacing:.02em;position:relative;padding-bottom:22px;
+  background:linear-gradient(100deg,var(--ink) 20%,color-mix(in srgb,var(--blue) 75%,var(--ink)) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+html body .page:not(#test):not(#home) .page-title::after{content:"";position:absolute;left:50%;bottom:6px;width:84px;height:3px;border-radius:3px;transform:translateX(-50%);background:linear-gradient(90deg,var(--blue),var(--gold))}
+html body .back{border-radius:999px;border:1px solid var(--mf-glass-line);background:var(--mf-card);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  font:700 .85rem var(--mf-font);letter-spacing:.06em;padding:.6rem 1.2rem;box-shadow:var(--mf-shadow)}
+html body .back:hover{border-color:var(--gold);transform:translateX(-3px)}
+html body .grid .card{border-radius:24px;border:1px solid var(--mf-glass-line);box-shadow:var(--mf-shadow);animation:mfUp .65s cubic-bezier(.2,.8,.2,1) both}
+html body .grid .card:nth-child(2){animation-delay:.06s}html body .grid .card:nth-child(3){animation-delay:.12s}html body .grid .card:nth-child(4){animation-delay:.18s}
+html body .grid .card:nth-child(5){animation-delay:.24s}html body .grid .card:nth-child(6){animation-delay:.3s}html body .grid .card:nth-child(7){animation-delay:.36s}html body .grid .card:nth-child(n+8){animation-delay:.4s}
+html body .grid .card:hover{border-color:var(--gold);box-shadow:0 30px 56px -24px color-mix(in srgb,var(--blue) 60%,transparent),0 0 0 1px color-mix(in srgb,var(--gold) 55%,transparent)}
+html body .text-card{background:var(--mf-card);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+html body .empty{border-radius:24px;background:var(--mf-card);border-color:var(--mf-glass-line)}
+
+/* AI integratsiya */
+html body .ai-card{border-radius:20px;background:var(--mf-card);border-color:var(--mf-glass-line);box-shadow:var(--mf-shadow);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:border-color .2s,transform .2s}
+html body .ai-card:hover{transform:translateY(-2px)}
+html body .ai-tabs button{background:var(--mf-card);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-family:var(--mf-font);letter-spacing:.02em}
+html body .ai-tabs button[aria-selected=true]{background:linear-gradient(135deg,var(--blue),#38bdf8);border-color:transparent;box-shadow:0 10px 24px -10px var(--blue)}
+html body .ai-btn{background:linear-gradient(135deg,var(--blue),#38bdf8);border-radius:12px;box-shadow:0 10px 22px -12px var(--blue);transition:transform .2s,filter .2s}
+html body .ai-btn:hover{background:linear-gradient(135deg,var(--blue2),var(--blue));transform:translateY(-2px)}
+html body .ai-tile{border-radius:20px;background:var(--mf-card);box-shadow:var(--mf-shadow)}
+html body .toast{border-radius:14px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+
+@media (prefers-reduced-motion:reduce){
+  .mf-glow,html body .glyphs span,.mf-nav,.mf-eyebrow,.mf-sub,html body .page.active,html body #home .actions .btn,html body .grid .card{animation:none!important}
+}
 </style>
 </head>
 <body>
@@ -506,8 +752,8 @@ function renderAI(){
   show(0)}
 
 /* ===== JONLI AI MASALA YECHUVCHI ===== */
-// MUHIM: o‘z saytingizga joylaganda endpoint’ni worker.js manziliga almashtiring (README: worker.js ichida).
-const AI_CONFIG={endpoint:"https://api.anthropic.com/v1/messages",model:"claude-sonnet-4-6",maxTokens:1500};
+// AI so‘rovlar Supabase Edge Function (ai-chat) orqali ketadi: API kalit brauzerga tushmaydi.
+const AI_CONFIG={endpoint:()=>AX_SUPABASE_URL+"/functions/v1/hyper-action",timeoutMs:90000,maxLen:2000};
 const SV_MODES={
 "Bosqichma-bosqich yechim":"Masalani to‘liq yech: 1) shartni tahlil qil (berilgan / topish kerak), 2) yechim yo‘lini topishga undaydigan 1-2 muammoli savol, 3) izohli yechim bosqichlari, 4) tekshirish, 5) javob, 6) agar bo‘lsa, boshqa yechim usulini qisqa ko‘rsat.",
 "Yo‘naltiruvchi maslahat (yechimsiz)":"Yechimni OCHIB BERMA. Faqat 3 ta yo‘naltiruvchi savol va 1 ta ishora ber, o‘quvchi o‘zi urinib ko‘rsin. Agar u o‘z yechimini yuborgan bo‘lsa, xatosini toping va tushuntir.",
@@ -515,10 +761,27 @@ const SV_MODES={
 "O‘xshash masalalar yarat":"Berilgan masalaga g‘oyasi o‘xshash, lekin sonlari va sharti boshqa 3 ta masala tuz (oson, o‘rta, murakkab). Javoblarini oxirida alohida ber."};
 const SV_SYSTEM="Sen «Matematika o‘qitish metodikasi» kursi uchun AI yordamchi-repetitorsan. Foydalanuvchilar: pedagogika universiteti talabalari (bo‘lajak o‘qituvchilar) va o‘quvchilar. O‘zbek tilida javob ber (foydalanuvchi boshqa tilda yozsa, shu tilda). Formulalarni LaTeX’siz, oddiy Unicode bilan yoz (x², √3, ½, ≤, π). Hisoblarni ehtiyotkorlik bilan ikki marta tekshir. Matematika va uni o‘qitishga aloqasiz so‘rovlarni xushmuomalalik bilan rad et. Javob tuzilgan va ixcham bo‘lsin; bo‘lim nomlarini **qalin** yoz.";
 const SV_EXAMPLES=["Ikki sonning yig‘indisi 20, ko‘paytmasi 96. Shu sonlarni toping. Kvadrat tenglamasiz ham yechish mumkinmi?","Uchburchakning ikki tomoni 7 sm va 10 sm. Uchinchi tomon qanday qiymatlar qabul qilishi mumkin? Nima uchun?","n² + n + 41 ifoda n = 1, 2, 3 da tub son beradi. Bundan «barcha natural n uchun tub» degan xulosa chiqarish to‘g‘rimi? n = 40 ni tekshiring."];
-let AI_CHAT=[],AI_LAST="",AI_BUSY=false;
+let AI_CHAT=[],AI_LAST="",AI_BUSY=false,AI_CTL=null,AI_LOADED=false,AI_USERSTOP=false;
+const AI_STORE="axiomatrix.ai.chat.v1";
+const AI_ERR={400:"So‘rov noto‘g‘ri yuborildi. Matnni tekshirib qayta yuboring.",429:"Soatlik so‘rovlar limiti tugadi. Birozdan keyin urinib ko‘ring (tizimga kirsangiz limit kattaroq bo‘ladi).",500:"AI xizmati hali sozlanmagan (sayt egasi: README_AI.md bo‘yicha Edge Function’ni joylang).",502:"AI xizmatida vaqtinchalik nosozlik. Qayta urinib ko‘ring.",504:"AI serveriga ulanib bo‘lmadi. Qayta urinib ko‘ring."};
 
+function aiLoad(){if(AI_LOADED)return;AI_LOADED=true;try{const d=JSON.parse(localStorage.getItem(AI_STORE)||"[]");if(Array.isArray(d))AI_CHAT=d.filter(m=>m&&(m.role==="user"||m.role==="assistant")&&typeof m.content==="string"&&typeof m.disp==="string").slice(-20)}catch(e){}}
+function aiSave(){try{localStorage.setItem(AI_STORE,JSON.stringify(AI_CHAT.filter(m=>m.role==="user"||m.role==="assistant").slice(-20)))}catch(e){}}
+
+/* Xavfsiz mini-markdown: avval escape, keyin **qalin**, *kursiv*, `kod`, ```blok```, ro‘yxat, sarlavha */
 const svEsc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-const svFmt=s=>svEsc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\n/g,"<br>");
+const svInline=t=>t.replace(/`([^`\n]+)`/g,"<code>$1</code>").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[\s(])\*(?!\s)([^*\n]*[^*\s])\*(?=[\s).,;:!?]|$)/g,"$1<i>$2</i>");
+function svFmt(src){
+  return svEsc(src).split(/```[a-zA-Z]*\n?/).map((p,i)=>{
+    if(i%2)return `<pre class="sv-code">${p.replace(/\n$/,"")}</pre>`;
+    let h="",list=null;const close=()=>{if(list){h+=`</${list}>`;list=null}};
+    for(const raw of p.split("\n")){const l=raw.trimEnd();let m;
+      if(m=l.match(/^\s*[-•]\s+(.*)/)){if(list!=="ul"){close();h+="<ul>";list="ul"}h+=`<li>${svInline(m[1])}</li>`}
+      else if(m=l.match(/^\s*\d+[.)]\s+(.*)/)){if(list!=="ol"){close();h+="<ol>";list="ol"}h+=`<li>${svInline(m[1])}</li>`}
+      else if(m=l.match(/^#{1,4}\s+(.*)/)){close();h+=`<h4>${svInline(m[1])}</h4>`}
+      else if(!l.trim())close();
+      else{close();h+=`<p>${svInline(l)}</p>`}}
+    close();return h}).join("")}
 
 function aiPanelSolver(){
   const opt=a=>a.map(x=>`<option>${x}</option>`).join("");
@@ -526,46 +789,91 @@ function aiPanelSolver(){
   <label>Topshiriq turi<select id="sv-mode">${opt(Object.keys(SV_MODES))}</select></label>
   <label>Auditoriya<select id="sv-aud">${opt(GEN_AUD)}</select></label>
   <label>Metodika mavzusi (ixtiyoriy)<select id="sv-lec"><option value="0">— tanlanmagan —</option>${LECTURES.slice(1).map((l,i)=>`<option value="${i+1}">${i+1}. ${l.title.replace(/\n/g," ").slice(0,44)}…</option>`).join("")}</select></label></div>
-  <div class="sv-log" id="sv-log" aria-live="polite"></div>
-  <div class="sv-box"><textarea id="sv-in" rows="3" placeholder="Masalani yoki muammoli savolni shu yerga yozing…" aria-label="Masala matni"></textarea>
-  <div class="ai-row"><button class="ai-btn" id="sv-send">Yuborish ➤</button><button class="ai-btn ghost" id="sv-new">Yangi suhbat</button><span class="ai-care">Enter — yuborish, Shift+Enter — yangi qator. AI xato qilishi mumkin: javobni tekshiring.</span></div></div></div>`}
+  <div class="sv-log" id="sv-log" role="log" aria-live="polite" aria-label="AI suhbati"></div>
+  <div class="sv-box"><textarea id="sv-in" rows="3" maxlength="${AI_CONFIG.maxLen}" placeholder="Masalani yoki muammoli savolni shu yerga yozing…" aria-label="Masala matni"></textarea>
+  <div class="ai-row"><button class="ai-btn" id="sv-send">Yuborish ➤</button><button class="ai-btn ghost" id="sv-new">Yangi suhbat</button><span class="sv-count" id="sv-count" aria-hidden="true">0/${AI_CONFIG.maxLen}</span><span class="sv-quota" id="sv-quota"></span></div>
+  <p class="ai-care" style="margin:.6rem 0 0">Enter — yuborish, Shift+Enter — yangi qator. AI xato qilishi mumkin: javobni tekshiring. O‘quvchilarning shaxsiy ma’lumotlarini kiritmang.</p></div></div>`}
+
+function svMsgHtml(m,i,last,live){
+  const who=m.role==="user"?"Siz":m.role==="err"?"Xabar":"AI";
+  const body=m.role==="assistant"?svFmt(m.disp):svEsc(m.disp).replace(/\n/g,"<br>");
+  let act="";
+  if(m.role==="assistant"&&!live)act=`<div class="sv-act"><button class="sv-mini" data-cp="${i}">📋 Nusxalash</button>${last?'<button class="sv-mini" data-re="1">↻ Qayta yaratish</button>':""}</div>`;
+  if(m.role==="err")act=`<div class="sv-act">${m.retry?'<button class="sv-mini" data-re="1">↻ Qayta urinish</button>':""}<button class="sv-mini" data-fb="1">📋 Promptni nusxalash (boshqa AI chat uchun)</button></div>`;
+  return `<div class="sv-msg ${m.role}${live?" live":""}" data-i="${i}"><b>${who}</b><div class="sv-md">${body}${m.cut?'<p class="sv-cut">⚠ Javob uzunlik chegarasiga yetdi. «Davom ettir» deb yozing.</p>':""}</div>${act}</div>`}
 
 function svPaint(){
   const log=document.getElementById("sv-log");if(!log)return;
-  if(!AI_CHAT.length){log.innerHTML=`<div class="sv-hello"><b>Masalangizni yozing</b>Yoki namunalardan birini tanlang:</div>`+SV_EXAMPLES.map((x,i)=>`<button class="sv-chip" data-ex="${i}">${x}</button>`).join("");return}
-  log.innerHTML=AI_CHAT.map(m=>`<div class="sv-msg ${m.role}"><b>${m.role==="user"?"Siz":m.role==="err"?"Xabar":"AI"}</b><div>${svFmt(m.disp)}</div>${m.role==="err"?'<button class="ai-btn ghost" data-fb="1">📋 Promptni nusxalash (boshqa AI chat uchun)</button>':""}</div>`).join("")+(AI_BUSY?'<div class="sv-msg assistant"><b>AI</b><div class="sv-dots"><i></i><i></i><i></i></div></div>':"");
-  log.scrollTop=log.scrollHeight}
+  const near=log.scrollHeight-log.scrollTop-log.clientHeight<80;
+  if(!AI_CHAT.length&&!AI_BUSY){log.innerHTML=`<div class="sv-hello"><b>Masalangizni yozing</b>Yoki namunalardan birini tanlang:</div>`+SV_EXAMPLES.map((x,i)=>`<button class="sv-chip" data-ex="${i}">${svEsc(x)}</button>`).join("");svBtn();return}
+  const lastA=AI_CHAT.map(m=>m.role).lastIndexOf("assistant");
+  log.innerHTML=AI_CHAT.map((m,i)=>svMsgHtml(m,i,i===lastA&&i===AI_CHAT.length-1,AI_BUSY&&i===AI_CHAT.length-1&&m.role==="assistant")).join("")
+   +(AI_BUSY&&AI_CHAT[AI_CHAT.length-1]?.role==="user"?'<div class="sv-msg assistant"><b>AI</b><div class="sv-dots"><i></i><i></i><i></i></div></div>':"");
+  if(near||AI_BUSY)log.scrollTop=log.scrollHeight;svBtn()}
 
-async function svSend(){
-  const inp=document.getElementById("sv-in"),q=inp.value.trim();if(!q||AI_BUSY)return;
-  const mode=document.getElementById("sv-mode").value,aud=document.getElementById("sv-aud").value,lec=+document.getElementById("sv-lec").value;
-  const composed=`Auditoriya: ${aud}.${lec?`\nMetodika mavzusi: ${LECTURES[lec].title.replace(/\n/g," ")}.`:""}\nTopshiriq: ${SV_MODES[mode]}\n\nMasala / savol:\n${q}`;
-  AI_LAST=SV_SYSTEM+"\n\n"+composed;
-  AI_CHAT.push({role:"user",content:composed,disp:q});inp.value="";AI_BUSY=true;svPaint();
-  let msgs=AI_CHAT.filter(m=>m.role==="user"||m.role==="assistant").slice(-10).map(m=>({role:m.role,content:m.content}));
+let svRaf=0;
+function svStream(){ // faqat oxirgi javob pufagini yangilaydi (tez va miltillamaydi)
+  if(svRaf)return;svRaf=requestAnimationFrame(()=>{svRaf=0;
+    const log=document.getElementById("sv-log"),el=log&&log.querySelector(".sv-msg.live .sv-md");if(!el)return;
+    const m=AI_CHAT[AI_CHAT.length-1],near=log.scrollHeight-log.scrollTop-log.clientHeight<120;
+    el.innerHTML=svFmt(m.disp);if(near)log.scrollTop=log.scrollHeight})}
+
+function svBtn(){const b=document.getElementById("sv-send");if(!b)return;b.textContent=AI_BUSY?"■ To‘xtatish":"Yuborish ➤";b.setAttribute("aria-label",AI_BUSY?"Javobni to‘xtatish":"Yuborish")}
+function svCount(){const i=document.getElementById("sv-in"),c=document.getElementById("sv-count");if(i&&c)c.textContent=i.value.length+"/"+AI_CONFIG.maxLen}
+function svQuota(r){const el=document.getElementById("sv-quota"),rem=r.headers.get("x-ai-remaining"),lim=r.headers.get("x-ai-limit");if(el&&rem!==null)el.textContent="Soatlik limit: "+rem+" / "+lim+" qoldi"}
+
+async function svHeaders(){
+  const h={"Content-Type":"application/json",apikey:AX_SUPABASE_KEY};
+  try{if(typeof axSupabaseClient!=="undefined"&&axSupabaseClient){const {data}=await axSupabaseClient.auth.getSession();if(data&&data.session)h.Authorization="Bearer "+data.session.access_token}}catch(e){}
+  return h}
+
+async function svSend(retry){
+  if(AI_BUSY)return;
+  const inp=document.getElementById("sv-in");
+  if(retry===true){while(AI_CHAT.length&&AI_CHAT[AI_CHAT.length-1].role!=="user")AI_CHAT.pop();if(!AI_CHAT.length)return}
+  else{
+    const q=inp.value.trim();if(!q)return;
+    const mode=document.getElementById("sv-mode").value,aud=document.getElementById("sv-aud").value,lec=+document.getElementById("sv-lec").value;
+    const composed=`Auditoriya: ${aud}.${lec?`\nMetodika mavzusi: ${LECTURES[lec].title.replace(/\n/g," ")}.`:""}\nTopshiriq: ${SV_MODES[mode]}\n\nMasala / savol:\n${q}`;
+    AI_LAST=SV_SYSTEM+"\n\n"+composed;AI_CHAT.push({role:"user",content:composed,disp:q});inp.value="";svCount()}
+  AI_BUSY=true;AI_CTL=new AbortController();svPaint();
+  const msgs=AI_CHAT.filter(m=>m.role==="user"||m.role==="assistant").slice(-10).map(m=>({role:m.role,content:m.content}));
   while(msgs.length&&msgs[0].role!=="user")msgs.shift();
-  const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),60000);
+  const to=setTimeout(()=>AI_CTL.abort(),AI_CONFIG.timeoutMs);
+  let reply=null;AI_USERSTOP=false;
   try{
-    const r=await fetch(AI_CONFIG.endpoint,{method:"POST",headers:{"Content-Type":"application/json"},signal:ctl.signal,
-      body:JSON.stringify({model:AI_CONFIG.model,max_tokens:AI_CONFIG.maxTokens,system:SV_SYSTEM,messages:msgs})});
-    const d=await r.json();
-    if(!r.ok||d.error)throw new Error((d.error&&d.error.message)||("HTTP "+r.status));
-    const text=(d.content||[]).map(c=>c.type==="text"?c.text:"").join("\n").trim();
-    if(!text)throw new Error("Bo‘sh javob");
-    AI_CHAT.push({role:"assistant",content:text,disp:text});
+    const r=await fetch(AI_CONFIG.endpoint(),{method:"POST",headers:await svHeaders(),signal:AI_CTL.signal,body:JSON.stringify({messages:msgs})});
+    svQuota(r);
+    if(!r.ok){const e=new Error(AI_ERR[r.status]||("Server xatosi (HTTP "+r.status+")"));e.http=r.status;throw e}
+    reply={role:"assistant",content:"",disp:""};AI_CHAT.push(reply);svPaint();
+    const rd=r.body.getReader(),dec=new TextDecoder();let buf="",done=false;
+    while(!done){const {value,done:d}=await rd.read();if(d)break;buf+=dec.decode(value,{stream:true});
+      let i;while((i=buf.indexOf("\n\n"))>=0){const ev=buf.slice(0,i).trim();buf=buf.slice(i+2);
+        if(!ev.startsWith("data:"))continue;const p=ev.slice(5).trim();if(p==="[DONE]"){done=true;break}
+        let j;try{j=JSON.parse(p)}catch(e){continue}
+        if(j.t){reply.content+=j.t;reply.disp=reply.content;svStream()}
+        if(j.cut)reply.cut=true;
+        if(j.err)throw new Error(AI_ERR[502])}}
+    if(!reply.content.trim())throw new Error("AI bo‘sh javob qaytardi.");
   }catch(e){
-    AI_CHAT.push({role:"err",content:"",disp:"AI serveriga ulanib bo‘lmadi ("+(e.name==="AbortError"?"vaqt tugadi":e.message)+"). Sayt egasi AI_CONFIG.endpoint’ni sozlashi kerak. Hozircha tayyor promptni nusxalab, istalgan AI chatga qo‘yishingiz mumkin."});
+    const aborted=e.name==="AbortError";
+    if(reply&&!reply.content.trim()){AI_CHAT.splice(AI_CHAT.indexOf(reply),1);reply=null}
+    if(aborted&&AI_USERSTOP){} // foydalanuvchi o‘zi to‘xtatdi: qisman javob qoladi, xabar chiqmaydi
+    else AI_CHAT.push({role:"err",content:"",retry:true,disp:aborted?"Javob juda uzoq kechikdi (vaqt tugadi). Qayta urinib ko‘ring.":e.name==="TypeError"?"Internet aloqasi yo‘q yoki AI server manzili noto‘g‘ri sozlangan.":e.message})
   }
-  clearTimeout(to);AI_BUSY=false;svPaint()}
+  clearTimeout(to);AI_BUSY=false;AI_CTL=null;aiSave();svPaint()}
 
 function svInit(){
-  const inp=document.getElementById("sv-in");
-  document.getElementById("sv-send").onclick=svSend;
-  document.getElementById("sv-new").onclick=()=>{AI_CHAT=[];svPaint()};
-  inp.onkeydown=e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();svSend()}};
-  document.getElementById("sv-log").onclick=e=>{
-    const x=e.target.closest("[data-ex]");if(x){inp.value=SV_EXAMPLES[+x.dataset.ex];inp.focus();return}
-    if(e.target.closest("[data-fb]"))aiCopy(AI_LAST)};
+  aiLoad();const inp=document.getElementById("sv-in"),log=document.getElementById("sv-log");
+  document.getElementById("sv-send").onclick=()=>AI_BUSY?(AI_USERSTOP=true,AI_CTL&&AI_CTL.abort()):svSend();
+  document.getElementById("sv-new").onclick=()=>{AI_USERSTOP=true;if(AI_CTL)AI_CTL.abort();AI_CHAT=[];aiSave();svPaint()};
+  inp.oninput=svCount;
+  inp.onkeydown=e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();svSend()}};
+  log.onclick=e=>{
+    const x=e.target.closest("[data-ex]");if(x){inp.value=SV_EXAMPLES[+x.dataset.ex];svCount();inp.focus();return}
+    if(e.target.closest("[data-fb]")){aiCopy(AI_LAST||SV_SYSTEM);return}
+    if(e.target.closest("[data-re]")){svSend(true);return}
+    const c=e.target.closest("[data-cp]");if(c&&AI_CHAT[+c.dataset.cp])aiCopy(AI_CHAT[+c.dataset.cp].content)};
   svPaint()}
 
 // Amaliy mashg’ulotlar bloklari (Python: birinchi()...oltinchi() o‘rniga).
@@ -1179,6 +1487,543 @@ window.AXIOMATRIX_ALGEBRAIC_DYNAMICS=AD;
 if(typeof AMALIY_BLOCKS!=='undefined'&&AMALIY_BLOCKS[2])AMALIY_BLOCKS[2].open=()=>AD.open();
 })();
 
+// AXIOMATRIX — Harmonic Analysis (Garmonik tahlil): Furye qatori, garmonikalar sintezi, FFT, filtrlash, ortogonallik
+(function(){
+const $=id=>document.getElementById(id);
+const rnd=(a,b)=>Math.floor(Math.random()*(b-a+1))+a;
+const PI=Math.PI,TAU=2*Math.PI;
+const fx=v=>Number.isFinite(v)?String(+v.toPrecision(7)):v===Infinity?'+∞':v===-Infinity?'−∞':'aniqlanmagan';
+const r4=v=>fx(+v.toFixed(4)),r5=v=>fx(+v.toFixed(5));
+const z=v=>Math.abs(v)<1e-12?'0':fx(+v.toPrecision(5));
+const S=(m,t)=>{$('ha-out-'+m).textContent=t},SA=(m,t)=>{const o=$('ha-out-'+m);o.textContent+=(o.textContent?'\n':'')+t};
+const MP=()=>{if(!window.AXIOMATRIX_MATH)throw Error('Ifoda parseri topilmadi.');return window.AXIOMATRIX_MATH.parse};
+const V=id=>{const raw=String($(id).value).trim().replace(',','.');let v=Number(raw);
+  if(raw===''||!Number.isFinite(v)){try{v=MP()(raw)(0)}catch(e){v=NaN}}
+  if(!Number.isFinite(v))throw Error('«'+$(id).value+'» — son emas.');return v};
+const I=(id,lo,hi,nm)=>{const v=V(id);if(!Number.isInteger(v)||v<lo||v>hi)throw Error(nm+' '+lo+' dan '+hi+' gacha butun son bo‘lsin.');return v};
+const F=id=>{const f=MP()($(id).value);return x=>{try{return f(x)}catch(e){return NaN}}};
+const wrap=x=>x-TAU*Math.floor((x+PI)/TAU);
+const simp=(g,a,b,n)=>{n=n||20000;const h=(b-a)/n;let s=g(a)+g(b);for(let i=1;i<n;i++)s+=g(a+i*h)*(i%2?4:2);return s*h/3};
+const gauss=()=>{let u=0,v=0;while(u===0)u=Math.random();while(v===0)v=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(TAU*v)};
+const piL=k=>{if(k===0)return'0';const s=k<0?'−':'',a=Math.abs(k);if(a%2===0){const m=a/2;return s+(m===1?'π':m+'π')}return s+(a===1?'π/2':a+'π/2')};
+
+/* ---------- grafik: chiziq, nuqta, ustun (stem), soya, afsona ---------- */
+function nice(r){const p=10**Math.floor(Math.log10(r)),m=r/p;return(m<1.5?1:m<3?2:m<7?5:10)*p}
+function plot(cv,series,xa,xb,o){
+  o=o||{};const dpr=window.devicePixelRatio||1,W=cv.clientWidth||600,H=cv.clientHeight||340;
+  cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+  const g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);
+  const N=Math.max(300,Math.min(1600,W*2|0));
+  const data=series.map(s=>{if(s.f){const p=[];for(let k=0;k<=N;k++){const x=xa+(xb-xa)*k/N,y=s.f(x);p.push([x,Number.isFinite(y)?y:NaN])}return p}
+    return s.xs.map((x,i)=>[x,Number.isFinite(s.ys[i])?s.ys[i]:NaN])});
+  let lo=Infinity,hi=-Infinity;
+  data.forEach(p=>p.forEach(q=>{const y=q[1];if(y===y){if(y<lo)lo=y;if(y>hi)hi=y}}));
+  if(o.shade){const sh=o.shade;for(let k=0;k<=200;k++){const y=sh.f(sh.a+(sh.b-sh.a)*k/200);if(Number.isFinite(y)){if(y<lo)lo=y;if(y>hi)hi=y}}}
+  if(series.some(s=>s.stem)&&lo>0)lo=0;
+  if(!Number.isFinite(lo)){lo=-1;hi=1}
+  if(o.ymin!==undefined)lo=o.ymin;if(o.ymax!==undefined)hi=o.ymax;
+  if(hi-lo<1e-9){lo-=1;hi+=1}
+  const pad=(hi-lo)*.1;if(o.ymin===undefined)lo-=pad;if(o.ymax===undefined)hi+=pad;
+  const L=50,R=14,T=14,B=28,X=x=>L+(x-xa)/(xb-xa)*(W-L-R),Y=y=>H-B-(y-lo)/(hi-lo)*(H-T-B);
+  g.fillStyle='#071323';g.fillRect(0,0,W,H);g.font='11px ui-monospace,monospace';g.lineWidth=1;g.strokeStyle='#17304a';g.fillStyle='#7f98b5';
+  if(o.pi){const k0=Math.ceil(xa/(PI/2)-1e-9),k1=Math.floor(xb/(PI/2)+1e-9),st=(k1-k0)>10?2:1;
+    for(let k=k0;k<=k1;k+=1){const x=k*PI/2;g.beginPath();g.moveTo(X(x),T);g.lineTo(X(x),H-B);g.stroke();if((k-k0)%st===0){g.textAlign='center';g.fillText(piL(k),X(x),H-9)}}}
+  else{const sx=nice((xb-xa)/8);for(let x=Math.ceil(xa/sx)*sx;x<=xb+1e-9;x+=sx){g.beginPath();g.moveTo(X(x),T);g.lineTo(X(x),H-B);g.stroke();g.textAlign='center';g.fillText(String(+x.toPrecision(4)),X(x),H-9)}}
+  const sy=nice((hi-lo)/6);
+  for(let y=Math.ceil(lo/sy)*sy;y<=hi+1e-9;y+=sy){g.beginPath();g.moveTo(L,Y(y));g.lineTo(W-R,Y(y));g.stroke();g.textAlign='right';g.fillText(String(+y.toPrecision(4)),L-5,Y(y)+4)}
+  g.strokeStyle='#5b7da3';g.lineWidth=1.5;
+  if(lo<0&&hi>0){g.beginPath();g.moveTo(L,Y(0));g.lineTo(W-R,Y(0));g.stroke()}
+  if(xa<0&&xb>0){g.beginPath();g.moveTo(X(0),T);g.lineTo(X(0),H-B);g.stroke()}
+  if(o.xl){g.fillStyle='#7f98b5';g.textAlign='right';g.fillText(o.xl,W-R,H-B-5)}
+  g.save();g.beginPath();g.rect(L,T,W-L-R,H-T-B);g.clip();
+  if(o.shade){const sh=o.shade,n=400,pts=[];for(let k=0;k<=n;k++){const x=sh.a+(sh.b-sh.a)*k/n,y=sh.f(x);pts.push([x,Number.isFinite(y)?y:0])}
+    [['rgba(56,189,248,.30)',T,Y(0)],['rgba(244,114,182,.30)',Y(0),H]].forEach(c=>{g.save();g.beginPath();g.rect(L,c[1],W-L-R,c[2]-c[1]);g.clip();g.fillStyle=c[0];g.beginPath();g.moveTo(X(sh.a),Y(0));pts.forEach(p=>g.lineTo(X(p[0]),Y(p[1])));g.lineTo(X(sh.b),Y(0));g.closePath();g.fill();g.restore()})}
+  series.forEach((s,i)=>{const P=data[i];g.strokeStyle=s.c;g.fillStyle=s.c;g.lineWidth=s.w||2.2;g.setLineDash(s.d?[7,5]:[]);
+    if(s.stem){const best={};P.forEach(p=>{if(p[1]!==p[1])return;const px=Math.round(X(p[0]));if(best[px]===undefined||p[1]>best[px][1])best[px]=p});
+      g.lineWidth=P.length>120?1.2:2.4;g.setLineDash([]);
+      Object.values(best).forEach(p=>{g.beginPath();g.moveTo(X(p[0]),Y(0));g.lineTo(X(p[0]),Y(p[1]));g.stroke();if(P.length<=80){g.beginPath();g.arc(X(p[0]),Y(p[1]),3,0,7);g.fill()}})}
+    else{g.beginPath();let pen=false,py=0;
+      P.forEach(p=>{if(p[1]!==p[1]){pen=false;return}if(pen&&s.brk&&Math.abs(p[1]-py)>(hi-lo)*.5)pen=false;
+        if(pen)g.lineTo(X(p[0]),Y(p[1]));else{g.moveTo(X(p[0]),Y(p[1]));pen=true}py=p[1]});g.stroke();
+      if(s.dots){g.setLineDash([]);P.forEach(p=>{if(p[1]===p[1]){g.beginPath();g.arc(X(p[0]),Y(p[1]),3.2,0,7);g.fill()}})}}});
+  g.setLineDash([]);(o.pts||[]).forEach(p=>{g.fillStyle=p.c||'#fbbf24';g.beginPath();g.arc(X(p.x),Y(p.y),5,0,7);g.fill()});
+  (o.labels||[]).forEach(p=>{g.fillStyle='#fde68a';g.font='11px ui-monospace,monospace';g.textAlign='center';g.fillText(p.t,Math.min(W-R-20,Math.max(L+20,X(p.x))),Math.max(T+11,Y(p.y)-8))});
+  g.restore();
+  let ly=T+6;g.font='12px Inter,Arial,sans-serif';g.textAlign='left';
+  let lx=L+10;if(o.lr){let mw=0;series.forEach(s=>{if(s.n)mw=Math.max(mw,g.measureText(s.n).width)});lx=W-R-mw-40}
+  series.forEach(s=>{if(!s.n)return;g.strokeStyle=s.c;g.lineWidth=3;g.setLineDash(s.d?[5,3]:[]);g.beginPath();g.moveTo(lx,ly+6);g.lineTo(lx+20,ly+6);g.stroke();g.setLineDash([]);g.fillStyle='#cbd5e1';g.fillText(s.n,lx+26,ly+10);ly+=16})}
+
+/* ---------- FFT (Kuli–Tyuki, 2 asosli) ---------- */
+function fft(re,im){const n=re.length;
+  for(let i=1,j=0;i<n;i++){let b=n>>1;for(;j&b;b>>=1)j^=b;j^=b;if(i<j){let t=re[i];re[i]=re[j];re[j]=t;t=im[i];im[i]=im[j];im[j]=t}}
+  for(let len=2;len<=n;len<<=1){const ang=-TAU/len,wr=Math.cos(ang),wi=Math.sin(ang),h=len>>1;
+    for(let i=0;i<n;i+=len){let cr=1,ci=0;for(let j=0;j<h;j++){const a=i+j,b=a+h,vr=re[b]*cr-im[b]*ci,vi=re[b]*ci+im[b]*cr;re[b]=re[a]-vr;im[b]=im[a]-vi;re[a]+=vr;im[a]+=vi;const t=cr*wr-ci*wi;ci=cr*wi+ci*wr;cr=t}}}}
+function ifft(re,im){const n=re.length;for(let i=0;i<n;i++)im[i]=-im[i];fft(re,im);for(let i=0;i<n;i++){re[i]/=n;im[i]=-im[i]/n}}
+const WIN={'Hann':(i,N)=>.5-.5*Math.cos(TAU*i/N),'Hamming':(i,N)=>.54-.46*Math.cos(TAU*i/N),'Blackman':(i,N)=>.42-.5*Math.cos(TAU*i/N)+.08*Math.cos(2*TAU*i/N),'To‘g‘ri to‘rtburchak (oynasiz)':()=>1};
+function spectrum(x,fs,wn){const N=x.length,re=new Float64Array(N),im=new Float64Array(N);let cg=0;const w=WIN[wn]||WIN.Hann;
+  for(let i=0;i<N;i++){const wi=w(i,N);cg+=wi;re[i]=x[i]*wi}cg/=N;
+  let eng=0;for(let i=0;i<N;i++)eng+=re[i]*re[i];
+  fft(re,im);const M=N/2,A=new Float64Array(M+1);let pe=0;
+  for(let k=0;k<N;k++)pe+=re[k]*re[k]+im[k]*im[k];pe/=N;
+  for(let k=0;k<=M;k++)A[k]=(k===0||k===M?1:2)*Math.hypot(re[k],im[k])/(N*cg);
+  let sw2=0;for(let i=0;i<N;i++){const wi=w(i,N);sw2+=wi*wi}
+  return{A,re,im,df:fs/N,eng,pe,cg,sw2,N}}
+function peaks(sp,cnt){const A=sp.A,df=sp.df,mx=Math.max(...A),out=[];
+  for(let k=1;k<A.length-1;k++)if(A[k]>A[k-1]&&A[k]>=A[k+1]&&A[k]>.04*mx&&A[k]>1e-9){
+    const a=Math.log(A[k-1]+1e-300),b=Math.log(A[k]),c=Math.log(A[k+1]+1e-300),den=a-2*b+c,d=den?.5*(a-c)/den:0;
+    let E=0;for(let j=Math.max(1,k-3);j<=Math.min(A.length-2,k+3);j++)E+=(sp.re[j]*sp.re[j]+sp.im[j]*sp.im[j])/sp.N;
+    out.push({f:(k+d)*df,a:2*Math.sqrt(E/sp.sw2),k})}
+  if(A.length>1&&A[0]>.04*mx&&A[0]>A[1])out.push({f:0,a:A[0],k:0});
+  return out.sort((p,q)=>q.a-p.a).slice(0,cnt)}
+
+/* ---------- Furye qatori: signal kutubxonasi ---------- */
+const SIG={
+'To‘rtburchak to‘lqin (sgn x)':{f:x=>x<0?-1:x>0?1:0,a0:0,A:n=>0,B:n=>n%2?4/(PI*n):0,th:'a_n = 0,  b_n = 4/(πn) (n toq), 0 (n juft)'},
+'Arra tish f(x) = x':{f:x=>x,a0:0,A:n=>0,B:n=>2*(n%2?1:-1)/n,th:'a_n = 0,  b_n = 2(−1)^(n+1)/n'},
+'Uchburchak f(x) = |x|':{f:Math.abs,a0:PI,A:n=>n%2?-4/(PI*n*n):0,B:n=>0,th:'a_n = −4/(πn²) (n toq), 0 (n juft);  b_n = 0'},
+'Parabola f(x) = x²':{f:x=>x*x,a0:2*PI*PI/3,A:n=>4*(n%2?-1:1)/(n*n),B:n=>0,th:'a_n = 4(−1)^n/n²,  b_n = 0'},
+'To‘g‘rilangan sinus |sin x|':{f:x=>Math.abs(Math.sin(x)),a0:4/PI,A:n=>n%2?0:-4/(PI*(n*n-1)),B:n=>0,th:'a_n = −4/(π(n²−1)) (n juft), 0 (n toq);  b_n = 0'},
+'Impuls (|x| < π/2 da 1, aks holda 0)':{f:x=>Math.abs(x)<PI/2?1:0,a0:1,A:n=>2*Math.sin(n*PI/2)/(PI*n),B:n=>0,th:'a_n = 2·sin(nπ/2)/(πn),  b_n = 0'},
+'Maxsus: f(x) ni o‘zingiz kiriting':{custom:1}};
+function fsCtx(){
+  const key=$('h-sig').value,sg=SIG[key];if(!sg)throw Error('Signalni tanlang.');
+  const N=I('h-n',1,200,'Garmonikalar soni N'),x0=V('h-x0');
+  let f=sg.f,name=key;if(sg.custom){f=F('h-fx');name=$('h-fx').value+'  (−π; π) da, davriy davom ettirilgan'}
+  const fp=x=>f(wrap(x)),M=16384,fv=new Float64Array(M);let F2=0;
+  for(let k=0;k<M;k++){const x=-PI+(k+.5)*TAU/M,y=f(x);if(!Number.isFinite(y))throw Error('f(x) (−π; π) oraliqda aniqlanmagan yoki cheksiz.');fv[k]=y;F2+=y*y}
+  F2*=(TAU/M)/PI;
+  const a=[0],b=[0];let a0;
+  if(sg.A){a0=sg.a0;for(let n=1;n<=N;n++){a[n]=sg.A(n);b[n]=sg.B(n)}}
+  else{a0=0;for(let k=0;k<M;k++)a0+=fv[k];a0*=(TAU/M)/PI;
+    for(let n=1;n<=N;n++){let sa=0,sb=0;for(let k=0;k<M;k++){const x=-PI+(k+.5)*TAU/M;sa+=fv[k]*Math.cos(n*x);sb+=fv[k]*Math.sin(n*x)}a[n]=sa*(TAU/M)/PI;b[n]=sb*(TAU/M)/PI}}
+  return{sg,name,N,x0,fp,F2,co:{a0,a,b}}}
+const SNf=(c,N)=>x=>{let s=c.co.a0/2;for(let n=1;n<=N;n++)s+=c.co.a[n]*Math.cos(n*x)+c.co.b[n]*Math.sin(n*x);return s};
+function fsPlot(c,N){const SN=SNf(c,N),x0=c.x0;
+  plot($('ha-cv-fs'),[{f:c.fp,c:'#38bdf8',n:'f(x)',brk:1},{f:SN,c:'#fbbf24',n:'S_'+N+'(x)'}],-TAU,TAU,{pi:1,pts:[{x:wrap(x0),y:SN(x0)},{x:wrap(x0)+TAU,y:SN(x0)},{x:wrap(x0)-TAU,y:SN(x0)}]});
+  const xs=[],ys=[];for(let n=1;n<=N;n++){xs.push(n);ys.push(Math.hypot(c.co.a[n],c.co.b[n]))}
+  plot($('ha-cv-fs2'),[{xs,ys,c:'#34d399',stem:1,n:'amplituda spektri  A_n = √(a_n² + b_n²)'}],0,N+1,{ymin:0,xl:'n',lr:1})}
+function fsText(c,N){const co=c.co,a=co.a,b=co.b,L=[];
+  L.push(`[ FURYE QATORI ]  f(x) = ${c.name},  N = ${N} ta garmonika,  davr T = 2π`,
+   `f(x) ~ a₀/2 + Σ ( a_n·cos nx + b_n·sin nx ),    a₀ = ${r5(co.a0)}`);
+  if(c.sg.th)L.push('Nazariy formula: '+c.sg.th);
+  L.push('','  n    a_n           b_n           A_n = √(a²+b²)    φ_n = atan2(a,b)    (a·cos + b·sin = A·sin(nx + φ))');
+  const show=Math.min(N,12);
+  for(let n=1;n<=show;n++)L.push(`${String(n).padStart(3)}  ${z(a[n]).padEnd(13)} ${z(b[n]).padEnd(13)} ${z(Math.hypot(a[n],b[n])).padEnd(17)} ${z(Math.atan2(a[n],b[n]))}`);
+  if(N>show)L.push(`  … (jami ${N} ta, qisqartirildi)`);
+  const cc=n=>`${z(a[n]/2)} ${b[n]>0?'−':'+'} ${z(Math.abs(b[n])/2)}i`;
+  L.push('',`Kompleks shakl: f(x) ~ Σ c_n·e^(inx),  c_n = (a_n − i·b_n)/2,  c₀ = a₀/2 = ${r5(co.a0/2)}`);
+  for(let n=1;n<=Math.min(N,3);n++)L.push(`  c_${n} = ${cc(n)}`);
+  const SN=SNf(c,N),x0=c.x0,s0=SN(x0),fl=c.fp(x0-1e-7),fr=c.fp(x0+1e-7),avg=(fl+fr)/2,jmp=Math.abs(fr-fl)>1e-4;
+  L.push('',`x₀ = ${r5(x0)} nuqtada:  S_${N}(x₀) = ${r5(s0)}`);
+  L.push(jmp?`  f(x₀−0) = ${r5(fl)},  f(x₀+0) = ${r5(fr)}  →  Dirichlet teoremasi: uzilish nuqtasida qator yig‘indisi ½·(f(x₀−0)+f(x₀+0)) = ${r5(avg)}`
+   :`  f(x₀) = ${r5(c.fp(x0))}  →  uzluksiz nuqtada qator f(x₀) ga yaqinlashadi,  |f(x₀) − S_N(x₀)| = ${Math.abs(c.fp(x0)-s0).toExponential(2)}`);
+  let ps=co.a0*co.a0/2;for(let n=1;n<=N;n++)ps+=a[n]*a[n]+b[n]*b[n];const rest=Math.max(0,c.F2-ps);
+  L.push('',`Parseval tengligi:  (1/π)·∫f² dx = ${r5(c.F2)}   |   a₀²/2 + Σ_{n≤${N}} (a_n² + b_n²) = ${r5(ps)}`,
+   `  Qoldiq energiya = ${r5(rest)}  →  o‘rtacha kvadratik xatolik ‖f − S_N‖₂ ≈ ${r5(Math.sqrt(PI*rest))}   (N → ∞ da 0 ga intiladi)`);
+  let mS=-Infinity,mF=-Infinity,nF=Infinity;
+  for(let k=0;k<=3000;k++){const x=-PI+TAU*k/3000,s=SN(x),fv=c.fp(x);if(s>mS)mS=s;if(fv>mF)mF=fv;if(fv<nF)nF=fv}
+  const R=mF-nF,ov=mS-mF;
+  L.push(ov>.01*R&&N>=3?`Gibbs hodisasi: max S_N = ${r5(mS)},  max f = ${r5(mF)}  →  chiqib ketish ≈ ${r5(ov)} (diapazonning ${r4(100*ov/R)}% i). Sakrash yonida bu qiymat N ortganda ham ≈ 8,95% (sakrashga nisbatan) dan kamaymaydi, faqat torayadi.`
+   :'Gibbs hodisasi: sezilarli chiqib ketish yo‘q (funksiya uzluksiz yoki N kichik) — yaqinlashish tekis.');
+  return L.join('\n')}
+
+/* ---------- Tovush: WebAudio (PeriodicWave) ---------- */
+let AC=null,TONE=null,anim=null;
+const stopAnim=()=>{if(anim){clearInterval(anim);anim=null}};
+const stopTone=()=>{if(TONE){try{TONE.stop()}catch(e){}TONE=null}};
+function playTone(f0,re,im,sec){stopTone();
+  const Ctx=window.AudioContext||window.webkitAudioContext;if(!Ctx)throw Error('Bu brauzer audio (WebAudio) ni qo‘llamaydi.');
+  AC=AC||new Ctx();if(AC.state==='suspended')AC.resume();
+  const wave=AC.createPeriodicWave(Float32Array.from(re),Float32Array.from(im)),o=AC.createOscillator(),gn=AC.createGain(),t=AC.currentTime;
+  o.setPeriodicWave(wave);o.frequency.value=f0;gn.gain.setValueAtTime(0,t);gn.gain.linearRampToValueAtTime(.18,t+.04);gn.gain.setValueAtTime(.18,t+sec-.12);gn.gain.linearRampToValueAtTime(0,t+sec);
+  o.connect(gn);gn.connect(AC.destination);o.start(t);o.stop(t+sec+.05);TONE=o;o.onended=()=>{if(TONE===o)TONE=null}}
+
+/* ---------- Garmonikalar va nota ---------- */
+const NN=['do','do♯','re','re♯','mi','fa','fa♯','sol','sol♯','lya','lya♯','si'];
+function note(f){const m=69+12*Math.log2(f/440),r=Math.round(m),c=Math.round((m-r)*100);return NN[((r%12)+12)%12]+(Math.floor(r/12)-1)+' ('+(c>=0?'+':'')+c+' sent)'}
+const INT=['prima','oktava','oktava + kvinta','2 oktava','2 okt. + katta tersiya','2 okt. + kvinta','2 okt. + kichik septima','3 oktava','3 okt. + katta sekunda','3 okt. + katta tersiya','3 okt. + triton atrofi','3 okt. + kvinta','3 okt. + kichik seksta','3 okt. + kichik septima','3 okt. + katta septima','4 oktava'];
+const TIMB={
+'Arra tish (hamma garmonikalar, 1/k)':k=>1/k,
+'To‘rtburchak (toq garmonikalar, 1/k)':k=>k%2?1/k:0,
+'Uchburchak (toq, ±1/k²)':k=>k%2?(((k-1)/2)%2?-1:1)/(k*k):0,
+'Klarnetsimon (toq garmonikalar, taxminiy)':k=>k%2?Math.pow(k,-.8):.05/k,
+'Fleytasimon (zaif obertonlar, taxminiy)':k=>k===1?1:k===2?.35:k===3?.12:.03/k,
+'Sof sinus (faqat asosiy ton)':k=>k===1?1:0,
+'Maxsus (amplitudalarni qo‘lda kiriting)':null};
+function ampList(){const key=$('h-timb').value,K=I('h-k',1,32,'Garmonikalar soni');
+  if(TIMB[key]){const a=[];for(let k=1;k<=K;k++)a.push(TIMB[key](k));return a}
+  const parts=String($('h-amps').value).split(/[,;\s]+/).filter(Boolean);if(!parts.length)throw Error('Amplitudalar ro‘yxatini kiriting (masalan: 1, 0.5, 0.33).');
+  const mp=MP();return parts.slice(0,32).map(t=>{let v;try{v=mp(t)(0)}catch(e){v=NaN}if(!Number.isFinite(v))throw Error('«'+t+'» — son emas.');return v})}
+
+/* ---------- Spektral filtr ---------- */
+const lp=(f,fc,n)=>1/Math.sqrt(1+Math.pow(f/fc,2*n)),hp=(f,fc,n)=>f<=0?0:1/Math.sqrt(1+Math.pow(fc/f,2*n));
+const FT={'Past chastotali (LPF): f < f_c1 o‘tadi':(f,a,b,n)=>lp(f,a,n),'Yuqori chastotali (HPF): f > f_c1 o‘tadi':(f,a,b,n)=>hp(f,a,n),
+ 'Polosa o‘tkazuvchi (BPF): f_c1 < f < f_c2':(f,a,b,n)=>hp(f,a,n)*lp(f,b,n),'Polosa to‘suvchi (BSF): f_c1 … f_c2 kesiladi':(f,a,b,n)=>1-hp(f,a,n)*lp(f,b,n)};
+
+const ACT={
+/* ===== 1. FURYE QATORI ===== */
+'fs.build'(){stopAnim();const c=fsCtx();S('fs',fsText(c,c.N));fsPlot(c,c.N)},
+'fs.anim'(){stopAnim();const c=fsCtx(),Nm=c.N,step=Math.max(1,Math.ceil(Nm/40));let k=0;
+  const tick=()=>{k=Math.min(Nm,k+step);try{S('fs',fsText(c,k));fsPlot(c,k)}catch(e){stopAnim();return}if(k>=Nm)stopAnim()};tick();if(k<Nm)anim=setInterval(tick,170)},
+'fs.play'(){const c=fsCtx(),re=[0],im=[0];for(let n=1;n<=c.N;n++){re[n]=c.co.a[n];im[n]=c.co.b[n]}
+  playTone(220,re,im,2.2);S('fs',fsText(c,c.N)+`\n\n♪ Tovush: S_${c.N}(x) ning 220 Hz (lya3) dagi ${c.N} ta garmonikasi chalinmoqda.\n  N ni 1, 3, 9, 30 ga o‘zgartirib tembr qanday o‘zgarishini eshiting.`)},
+'fs.stop'(){stopAnim();stopTone()},
+
+/* ===== 2. GARMONIKALAR SINTEZI ===== */
+'syn.draw'(){const f0=V('h-f0');if(f0<20||f0>4000)throw Error('f₀ 20 Hz dan 4000 Hz gacha bo‘lsin.');
+  const am=ampList(),K=am.length,y=ms=>{let s=0;for(let k=1;k<=K;k++)s+=am[k-1]*Math.sin(TAU*k*f0*ms/1000);return s};
+  const T=1000/f0;plot($('ha-cv-syn'),[{f:y,c:'#38bdf8',n:'y(t) = Σ A_k·sin(2π·k·f₀·t)'}],0,3*T,{xl:'t, ms'});
+  const xs=[],ys=[];for(let k=1;k<=K;k++){xs.push(k);ys.push(Math.abs(am[k-1]))}
+  plot($('ha-cv-syn2'),[{xs,ys,c:'#34d399',stem:1,n:'garmonikalar amplitudasi |A_k|'}],0,K+1,{ymin:0,xl:'k',lr:1});
+  let pk=0;for(let i=0;i<=2000;i++)pk=Math.max(pk,Math.abs(y(T*i/2000)));
+  const rms=Math.sqrt(am.reduce((s,v)=>s+v*v,0)/2),L=[`[ GARMONIKALAR SINTEZI ]  asosiy ton f₀ = ${fx(f0)} Hz  →  ${note(f0)},   tembr: ${$('h-timb').value.split(' (')[0]}`,
+   `Davri T = 1/f₀ = ${r5(T)} ms,   garmonikalar soni K = ${K}`,`Eng katta |y| = ${r5(pk)},   RMS = √(ΣA_k²/2) = ${r5(rms)}   (Parseval: quvvat garmonikalar quvvatlari yig‘indisiga teng)`,'',
+   '  k    chastota k·f₀ (Hz)   nota (to‘g‘ri sozdan og‘ish)    A_k        dB (A₁ ga nisbatan)   interval'];
+  for(let k=1;k<=Math.min(K,16);k++){const A=am[k-1],db=A===0||am[0]===0?'−∞':r4(20*Math.log10(Math.abs(A/am[0])));
+    L.push(`${String(k).padStart(3)}  ${String(fx(+(k*f0).toFixed(3))).padEnd(20)} ${note(k*f0).padEnd(30)} ${z(A).padEnd(10)} ${String(db).padEnd(21)} ${INT[k-1]||''}`)}
+  if(K>16)L.push(`  … (jami ${K} ta, qisqartirildi)`);
+  const hi=K*f0>20000;L.push('',`Xulosa: tovush BALANDLIGI asosiy ton f₀ bilan, TEMBRI esa garmonikalar amplitudalari nisbati bilan aniqlanadi. Bir xil f₀ da skripka va fleyta shu sababli farq qiladi.`,
+   `Tekis temperatsiyalangan sozda f(m) = 440·2^((m−69)/12) Hz.${hi?'  Diqqat: yuqori garmonikalar 20 kHz dan oshdi — eshitilmaydi.':''}`);
+  S('syn',L.join('\n'))},
+'syn.play'(){const f0=V('h-f0');if(f0<20||f0>4000)throw Error('f₀ 20 Hz dan 4000 Hz gacha bo‘lsin.');
+  const am=ampList(),re=[0],im=[0];am.forEach((v,i)=>{re[i+1]=0;im[i+1]=v});
+  if(!am.some(v=>v!==0))throw Error('Barcha amplitudalar nol.');playTone(f0,re,im,2.2);SA('syn',`\n♪ Chalinmoqda: ${fx(f0)} Hz, ${am.length} ta garmonika (~2 s).`)},
+'syn.stop'(){stopTone();SA('syn','■ To‘xtatildi.')},
+
+/* ===== 3. FFT SPEKTR ===== */
+'fft.run'(){const fs=V('h-fs'),N=I('h-nn',8,16384,'N');if(fs<=0)throw Error('Diskretlash chastotasi fs > 0 bo‘lsin.');
+  if(N&(N-1))throw Error('N ikkining darajasi bo‘lsin (8, 16, …, 512, 1024, …, 16384).');
+  const f=F('h-sf'),sg=V('h-sn'),x=new Float64Array(N);
+  for(let n=0;n<N;n++){const v=f(n/fs);if(!Number.isFinite(v))throw Error('s(t) t = '+r5(n/fs)+' da aniqlanmagan.');x[n]=v+(sg?sg*gauss():0)}
+  const wn=$('h-win').value,sp=spectrum(x,fs,wn),A=sp.A,pk=peaks(sp,6);
+  const L=[`[ FFT SPEKTR ]  s(t) = ${$('h-sf').value},  fs = ${fx(fs)} Hz,  N = ${N},  oyna: ${wn.split(' (')[0]}${sg?',  shovqin σ = '+fx(sg):''}`,
+   `Chastota o‘lchami Δf = fs/N = ${r5(sp.df)} Hz,   Naykvist chastotasi fs/2 = ${fx(fs/2)} Hz,   kuzatish vaqti = ${r5(N/fs)} s`,'','Spektr cho‘qqilari (chastota — parabolik interpolyatsiya, amplituda — cho‘qqi atrofidagi energiya bo‘yicha):'];
+  if(!pk.length)L.push('  cho‘qqi topilmadi (signal deyarli nol yoki faqat shovqin).');
+  pk.forEach((p,i)=>L.push(`  ${i+1})  f ≈ ${r4(p.f)} Hz   amplituda ≈ ${r4(p.a)}   (bin k = ${p.k})`));
+  L.push('',`Parseval tekshiruvi: Σ|x_n·w_n|² = ${r5(sp.eng)},   (1/N)·Σ|X_k|² = ${r5(sp.pe)}   →  ${Math.abs(sp.eng-sp.pe)<=1e-9*(1+sp.eng)?'tenglik bajariladi ✓':'farq bor'}`,
+   'Eslatma: tonning chastotasi Δf ning butun karralisi bo‘lmasa, energiya qo‘shni binlarga “oqadi” (spektral leakage); Hann/Hamming/Blackman oynalari uni kamaytiradi.');
+  S('fft',L.join('\n'));
+  const fd=pk.length?pk[0].f:fs/10,M=Math.min(N,Math.max(48,Math.min(600,Math.ceil(fd>0?5*fs/fd:200)))),xs=[],ys=[];
+  for(let n=0;n<M;n++){xs.push(1000*n/fs);ys.push(x[n])}
+  plot($('ha-cv-fft'),[{xs,ys,c:'#38bdf8',n:'s(t) — vaqt sohasi (birinchi '+M+' ta sanoq)',dots:M<=120}],0,1000*(M-1)/fs,{xl:'t, ms'});
+  const fr=[],am=[];for(let k=0;k<A.length;k++){fr.push(k*sp.df);am.push(A[k])}
+  plot($('ha-cv-fft2'),[{xs:fr,ys:am,c:'#34d399',stem:1,n:'amplituda spektri |X(f)|'}],0,fs/2,{ymin:0,xl:'f, Hz',lr:1,labels:pk.slice(0,4).map(p=>({x:p.f,y:A[p.k],t:r4(p.f)+' Hz'}))})},
+'fft.alias'(){const fs=V('h-fs'),N=I('h-nn',8,16384,'N'),f=V('h-fa');if(fs<=0)throw Error('fs > 0 bo‘lsin.');if(N&(N-1))throw Error('N ikkining darajasi bo‘lsin.');if(f<0)throw Error('Chastota manfiy bo‘lmasin.');
+  const fa=f-fs*Math.round(f/fs),ab=Math.abs(fa),x=new Float64Array(N);for(let n=0;n<N;n++)x[n]=Math.sin(TAU*f*n/fs);
+  const sp=spectrum(x,fs,$('h-win').value),pk=peaks(sp,2),over=f>fs/2;
+  S('fft',[`[ ALIASING (SPEKTR QIZIQISHI) ]  sinus f = ${fx(f)} Hz,  fs = ${fx(fs)} Hz,  Naykvist chastotasi fs/2 = ${fx(fs/2)} Hz`,'',
+   over?`f > fs/2  →  Naykvist–Shennon teoremasi (fs > 2·f_max) BUZILDI.`:`f ≤ fs/2  →  teorema bajariladi, aliasing yo‘q.`,
+   `Ko‘rinadigan chastota: f_a = f − fs·round(f/fs) = ${fx(+fa.toFixed(6))} Hz   →   |f_a| = ${fx(+ab.toFixed(6))} Hz`,
+   pk.length?`FFT spektridagi cho‘qqi: ${r4(pk[0].f)} Hz  →  sanoqlar ${over?'haqiqiy '+fx(f)+' Hz ni emas, ':''}${r4(pk[0].f)} Hz ni “ko‘rsatadi”.`:'FFT da cho‘qqi topilmadi.',
+   '','Qoida: aliasingdan qochish uchun diskretlashdan oldin f_max dan yuqori chastotalarni anti-alias filtr bilan kesish va fs > 2·f_max olish kerak.',
+   'Misol: g‘ildirak “teskari aylanib” ko‘rinishi (kino effekti) ham aliasing.'].join('\n'));
+  const Tw=ab>0?Math.min(2/ab,N/fs):Math.min(20/fs,N/fs),xs=[],ys=[];for(let n=0;n/fs<=Tw;n++){xs.push(1000*n/fs);ys.push(x[n])}
+  plot($('ha-cv-fft'),[{f:t=>Math.sin(TAU*f*t/1000),c:'#38bdf8',n:'haqiqiy signal  '+fx(f)+' Hz',w:1.6},{f:t=>Math.sin(TAU*fa*t/1000),c:'#f472b6',d:1,n:'alias  '+fx(+ab.toFixed(4))+' Hz'},{xs,ys,c:'#fbbf24',dots:1,w:0.01,n:'sanoqlar (fs = '+fx(fs)+' Hz)'}],0,1000*Tw,{xl:'t, ms',ymin:-1.4,ymax:1.4});
+  const fr=[],am=[];for(let k=0;k<sp.A.length;k++){fr.push(k*sp.df);am.push(sp.A[k])}
+  plot($('ha-cv-fft2'),[{xs:fr,ys:am,c:'#34d399',stem:1,n:'sanoqlangan signal spektri'}],0,fs/2,{ymin:0,xl:'f, Hz',lr:1,labels:pk.slice(0,1).map(p=>({x:p.f,y:sp.A[p.k],t:r4(p.f)+' Hz'}))})},
+
+/* ===== 4. FILTRLASH ===== */
+'flt.run'(){const fs=V('f-fs'),N=I('f-n',64,8192,'N');if(fs<=0)throw Error('fs > 0 bo‘lsin.');if(N&(N-1))throw Error('N ikkining darajasi bo‘lsin.');
+  const f1=V('f-f1'),A1=V('f-a1'),f2=V('f-f2'),A2=V('f-a2'),sg=V('f-sg'),c1=V('f-c1'),c2=V('f-c2'),ord=I('f-ord',1,20,'Filtr tartibi'),key=$('f-type').value,H0=FT[key];
+  if(!H0)throw Error('Filtr turini tanlang.');if(c1<=0)throw Error('f_c1 > 0 bo‘lsin.');
+  const two=/BPF|BSF/.test(key);if(two&&!(c2>c1))throw Error('Polosali filtrda f_c2 > f_c1 bo‘lishi kerak.');
+  const H=f=>H0(f,c1,c2,ord),x=new Float64Array(N),cl=new Float64Array(N);
+  for(let n=0;n<N;n++){const t=n/fs;cl[n]=A1*Math.sin(TAU*f1*t);x[n]=cl[n]+A2*Math.sin(TAU*f2*t)+sg*gauss()}
+  const re=Float64Array.from(x),im=new Float64Array(N);fft(re,im);
+  for(let k=0;k<N;k++){const h=H((k<=N/2?k:N-k)*fs/N);re[k]*=h;im[k]*=h}
+  ifft(re,im);const y=re;let ei=0,eo=0;for(let n=0;n<N;n++){ei+=(x[n]-cl[n])**2;eo+=(y[n]-cl[n])**2}ei/=N;eo/=N;
+  const P=A1*A1/2,sIn=10*Math.log10(P/ei),sOut=10*Math.log10(P/eo);
+  S('flt',[`[ SPEKTRAL FILTRLASH ]  ${key.split(':')[0]},  tartib n = ${ord},  f_c1 = ${fx(c1)} Hz${two?`,  f_c2 = ${fx(c2)} Hz`:''}`,
+   `Foydali signal: ${fx(f1)} Hz (A = ${fx(A1)});  xalaqit: ${fx(f2)} Hz (A = ${fx(A2)});  oq shovqin σ = ${fx(sg)};  fs = ${fx(fs)} Hz,  N = ${N}`,'',
+   `|H(f₁)| = ${r5(H(f1))}   (foydali tonning o‘tishi)`,`|H(f₂)| = ${r5(H(f2))}   (xalaqitning susayishi: ${H(f2)>0?r4(-20*Math.log10(H(f2)))+' dB':'∞ dB'})`,'',
+   `Kirishda:  xatolik RMS = ${r5(Math.sqrt(ei))},   SNR = ${r4(sIn)} dB`,`Chiqishda: xatolik RMS = ${r5(Math.sqrt(eo))},   SNR = ${r4(sOut)} dB`,
+   `Yaxshilanish: ${sOut-sIn>=0?'+':''}${r4(sOut-sIn)} dB`,'',
+   'Usul: x → FFT → X(f)·H(f) → teskari FFT. |H(f)| Butterworth shaklida: 1/√(1+(f/f_c)^(2n)); n kattalashganda AChX to‘g‘ri to‘rtburchakka yaqinlashadi. H(f) haqiqiy bo‘lgani uchun filtr nol fazali.'].join('\n'));
+  const M=Math.min(N,256),xs=[],yn=[],yf=[],yc=[];for(let n=0;n<M;n++){xs.push(1000*n/fs);yn.push(x[n]);yf.push(y[n]);yc.push(cl[n])}
+  plot($('ha-cv-flt'),[{xs,ys:yn,c:'#5b7da3',w:1.2,n:'kirish (foydali + xalaqit + shovqin)'},{xs,ys:yc,c:'#34d399',d:1,n:'foydali signal (ideal)'},{xs,ys:yf,c:'#fbbf24',n:'filtr chiqishi'}],0,1000*(M-1)/fs,{xl:'t, ms'});
+  const s1=spectrum(x,fs,'Hann'),s2=spectrum(y,fs,'Hann'),fr=[],mx=Math.max(...s1.A);for(let k=0;k<s1.A.length;k++)fr.push(k*s1.df);
+  plot($('ha-cv-flt2'),[{xs:fr,ys:Array.from(s1.A),c:'#5b7da3',w:1.4,n:'kirish spektri'},{xs:fr,ys:Array.from(s2.A),c:'#fbbf24',n:'chiqish spektri'},{xs:fr,ys:fr.map(f=>H(f)*mx),c:'#34d399',d:1,w:1.6,n:'|H(f)| (shkala bo‘yicha)'}],0,fs/2,{ymin:0,xl:'f, Hz',lr:1})},
+
+/* ===== 5. ORTOGONALLIK ===== */
+'ort.int'(){const m=I('h-m',0,50,'m'),n=I('h-n2',0,50,'n'),pr=$('h-prod').value,
+  cc=simp(x=>Math.cos(m*x)*Math.cos(n*x),-PI,PI),ss=simp(x=>Math.sin(m*x)*Math.sin(n*x),-PI,PI),sc=simp(x=>Math.sin(m*x)*Math.cos(n*x),-PI,PI),c1=simp(x=>Math.cos(m*x),-PI,PI),s1=simp(x=>Math.sin(m*x),-PI,PI);
+  const tcc=m===n?(m===0?2*PI:PI):0,tss=m===n&&m>0?PI:0,t1=m===0?2*PI:0,ok=(a,b)=>Math.abs(a-b)<1e-6?'✓':'✗';
+  S('ort',[`[ TRIGONOMETRIK SISTEMANING ORTOGONALLIGI ]  m = ${m},  n = ${n},  oraliq [−π; π]`,'',
+   `∫ cos(mx)·cos(nx) dx = ${r5(cc)}     nazariy: ${r5(tcc)}  ${ok(cc,tcc)}   ${m===n?(m===0?'(m = n = 0: ∫1 dx = 2π)':'(m = n ≥ 1: π)'):'(m ≠ n: 0)'}`,
+   `∫ sin(mx)·sin(nx) dx = ${r5(ss)}     nazariy: ${r5(tss)}  ${ok(ss,tss)}`,`∫ sin(mx)·cos(nx) dx = ${r5(sc)}     nazariy: 0  ${ok(sc,0)}   (sin va cos har doim ortogonal)`,
+   `∫ cos(mx) dx        = ${r5(c1)}     nazariy: ${r5(t1)}  ${ok(c1,t1)}`,`∫ sin(mx) dx        = ${r5(s1)}     nazariy: 0  ${ok(s1,0)}`,'',
+   m!==n?'Xulosa: m ≠ n bo‘lgani uchun cos mx, cos nx (va sin mx, sin nx) o‘zaro ortogonal — musbat va manfiy yuzalar bir-birini yo‘qotadi (grafikda pushti va ko‘k soha).'
+        :'Xulosa: m = n — funksiyaning o‘z-o‘zi bilan skalyar ko‘paytmasi, ya’ni ‖·‖² (musbat yuza). Shu sababli Furye koeffitsiyenti a_n = (1/π)∫f·cos nx dx dagi 1/π normallash ko‘paytuvchisi paydo bo‘ladi.'].join('\n'));
+  const fa=pr.startsWith('sin(mx)·sin')?x=>Math.sin(m*x):pr.startsWith('cos')?x=>Math.cos(m*x):x=>Math.sin(m*x),fb=pr.startsWith('sin(mx)·sin')?x=>Math.sin(n*x):x=>Math.cos(n*x),pf=x=>fa(x)*fb(x);
+  plot($('ha-cv-ort'),[{f:fa,c:'#38bdf8',w:1.4,n:pr.split('·')[0]},{f:fb,c:'#fbbf24',w:1.4,n:pr.split('·')[1]},{f:pf,c:'#34d399',n:'ko‘paytma  '+pr}],-PI,PI,{pi:1,shade:{f:pf,a:-PI,b:PI}})},
+'ort.gram'(){const B=[['1',x=>1]];for(let k=1;k<=3;k++){B.push(['cos'+(k>1?k:'')+'x',x=>Math.cos(k*x)]);B.push(['sin'+(k>1?k:'')+'x',x=>Math.sin(k*x)])}
+  const G=B.map(p=>B.map(q=>simp(x=>p[1](x)*q[1](x),-PI,PI,6000))),w=8,L=['[ GRAM MATRITSASI ]  G_ij = ⟨e_i, e_j⟩ = ∫ e_i·e_j dx,  e = {1, cos x, sin x, cos 2x, sin 2x, cos 3x, sin 3x}','',' '.repeat(7)+B.map(p=>p[0].padStart(w)).join('')];
+  G.forEach((r,i)=>L.push(B[i][0].padEnd(7)+r.map(v=>(Math.abs(v)<1e-9?'0':String(+v.toFixed(4))).padStart(w)).join('')));
+  L.push('','Diagonal: ‖1‖² = 2π ≈ 6.2832,  ‖cos kx‖² = ‖sin kx‖² = π ≈ 3.1416;  diagonaldan tashqari barcha elementlar 0.',
+   'Demak sistema ORTOGONAL; e₀/√(2π), cos kx/√π, sin kx/√π — ORTONORMAL baza (Hilbert fazosi L²[−π, π] da).',
+   'Furye koeffitsiyenti — f ning shu bazadagi proyeksiyasi:  a_n = ⟨f, cos nx⟩/‖cos nx‖² = (1/π)∫f·cos nx dx.');
+  S('ort',L.join('\n'));plot($('ha-cv-ort'),[{f:Math.cos,c:'#38bdf8',n:'cos x'},{f:Math.sin,c:'#fbbf24',n:'sin x'},{f:x=>Math.cos(2*x),c:'#34d399',n:'cos 2x'},{f:x=>Math.sin(2*x),c:'#f472b6',n:'sin 2x'}],-PI,PI,{pi:1})},
+'ort.dot'(){const f=F('h-of'),g=F('h-og'),ip=(p,q)=>simp(x=>p(x)*q(x),-PI,PI,20000);
+  const ff=ip(f,f),gg=ip(g,g),fg=ip(f,g);if(![ff,gg,fg].every(Number.isFinite))throw Error('f yoki g [−π; π] da aniqlanmagan.');
+  const par=h=>{let ev=true,od=true;for(let k=1;k<=20;k++){const x=PI*k/21,p=h(x),q=h(-x);if(Math.abs(p-q)>1e-9*(1+Math.abs(p)))ev=false;if(Math.abs(p+q)>1e-9*(1+Math.abs(p)))od=false}return ev&&od?'f ≡ 0':ev?'juft':od?'toq':'na juft, na toq'};
+  const cs=fg/Math.sqrt(ff*gg),zero=Math.abs(cs)<1e-6;
+  S('ort',[`[ SKALYAR KO‘PAYTMA ]  f = ${$('h-of').value},  g = ${$('h-og').value},  oraliq [−π; π]`,'',`⟨f, g⟩ = ∫ f·g dx = ${r5(fg)}`,`‖f‖ = √⟨f,f⟩ = ${r5(Math.sqrt(ff))},   ‖g‖ = ${r5(Math.sqrt(gg))}`,
+   Number.isFinite(cs)?`cos θ = ⟨f,g⟩/(‖f‖·‖g‖) = ${r5(cs)}   →   θ = ${r4(Math.acos(Math.max(-1,Math.min(1,cs)))*180/PI)}°`:'cos θ aniqlanmagan (norma 0).','',
+   `f: ${par(f)},   g: ${par(g)}`,zero?'Xulosa: f ⟂ g (ortogonal).'+((par(f)==='juft'&&par(g)==='toq')||(par(f)==='toq'&&par(g)==='juft')?' Sababi: juft va toq funksiya ko‘paytmasi toq, simmetrik oraliqda integrali 0.':''):'Xulosa: f va g ortogonal emas.',
+   'Eslatma: juft funksiya Furye qatorida faqat cos, toq funksiyada faqat sin hadlari qoladi.'].join('\n'));
+  plot($('ha-cv-ort'),[{f,c:'#38bdf8',w:1.4,n:'f'},{f:g,c:'#fbbf24',w:1.4,n:'g'},{f:x=>f(x)*g(x),c:'#34d399',n:'f·g'}],-PI,PI,{pi:1,shade:{f:x=>f(x)*g(x),a:-PI,b:PI}})},
+
+/* ===== 6. MASHQ ===== */
+'mashq.new'(){qNew()},'mashq.check'(){qCheck()},
+'mashq.reset'(){Q.level=1;Q.score=0;Q.streak=0;Q.cur=null;qStatus();$('ha-q').textContent='Yangi masala tugmasini bosing.';S('mashq','Daraja va ball qayta boshlandi.')}};
+
+/* ---- adaptiv mashq ---- */
+const Q={level:1,score:0,streak:0,cur:null};
+const qStatus=()=>{$('ha-q-status').textContent=`Daraja: ${Q.level} | Ball: ${Q.score} | Ketma-ket to‘g‘ri: ${Q.streak}/3`};
+function qNew(){const L=Q.level,k=rnd(0,5);let t,ans;
+  if(k===0){const v=rnd(0,2);
+    if(v===0){const n=rnd(1,2+L);t=`f(x) = x funksiyaning (−π; π) oraliqdagi Furye qatorida sin(nx) oldidagi b_n koeffitsiyentni toping, n = ${n}. (Kasr, o‘nli son yoki π bilan, masalan 2/3)`;ans=2*(n%2?1:-1)/n}
+    else if(v===1){const n=rnd(1,2+L);t=`f(x) = x² funksiyaning (−π; π) oraliqdagi Furye qatorida cos(nx) oldidagi a_n koeffitsiyentni toping, n = ${n}.`;ans=4*(n%2?-1:1)/(n*n)}
+    else{const n=2*rnd(0,1+L)+1;t=`To‘rtburchak to‘lqin: f = −1 (−π<x<0), f = 1 (0<x<π). b_n = 4/(πn) (n toq). n = ${n} uchun b_n ni toping. (π ni “pi” deb yozing, masalan 4/(3pi))`;ans=4/(PI*n)}}
+  else if(k===1){const v=rnd(0,2),fs=[50,100,125,200,250,500,1000];
+    if(v===0){const f0=[55,110,220,261,330,440][rnd(0,5)],h=rnd(2,3+L);t=`Asosiy ton chastotasi f₀ = ${f0} Hz. ${h}-garmonikaning chastotasi necha Hz?`;ans=h*f0}
+    else if(v===1){const f=fs[rnd(0,6)];t=`Chastotasi f = ${f} Hz bo‘lgan sinusoidaning davri T necha millisekund (ms)?`;ans=1000/f}
+    else{const f0=rnd(2,9)*50,h=rnd(3,5+L);t=`Asosiy ton ${f0} Hz bo‘lsa, ${h}-garmonika va asosiy ton chastotalari orasidagi farq necha Hz?`;ans=(h-1)*f0}}
+  else if(k===2){const v=rnd(0,2);
+    if(v===0){const fs=rnd(2,20)*500;t=`Diskretlash chastotasi fs = ${fs} Hz. Naykvist chastotasi necha Hz?`;ans=fs/2}
+    else if(v===1){const fm=rnd(2,12)*250;t=`Signalning eng yuqori chastotasi ${fm} Hz. Aliasingsiz diskretlash uchun minimal fs necha Hz (Naykvist–Shennon)?`;ans=2*fm}
+    else{const fs=rnd(4,12)*100,f=fs/2+rnd(1,Math.max(1,fs/2-1));t=`fs = ${fs} Hz bilan sanoqlangan f = ${f} Hz li sinusoida qanday chastotada (Hz) ko‘rinadi? (alias, |f − fs|)`;ans=Math.abs(f-fs*Math.round(f/fs))}}
+  else if(k===3){const n=L>3?8:4,x=Array.from({length:n},()=>rnd(-4,6)),v=rnd(0,1);
+    if(v===0||n===8){t=`x = [${x.join(', ')}] ketma-ketlikning DFT sida X[0] = Σ x[n] ni toping.`;ans=x.reduce((s,q)=>s+q,0)}
+    else{t=`x = [${x.join(', ')}] (N = 4) ketma-ketlikning DFT sida X[2] = x₀ − x₁ + x₂ − x₃ ni toping.`;ans=x[0]-x[1]+x[2]-x[3]}}
+  else if(k===4){const v=rnd(0,4),m=rnd(1,3+L),n=rnd(1,3+L);
+    if(v===0){t=`∫ sin²(${m}x) dx  [−π; π] oraliqda. (π ni “pi” deb yozing)`;ans=PI}
+    else if(v===1){let n2=n;if(n2===m)n2=m+1;t=`∫ sin(${m}x)·sin(${n2}x) dx  [−π; π] oraliqda.`;ans=0}
+    else if(v===2){t=`∫ 1 dx  [−π; π] oraliqda. (π ni “pi” deb yozing)`;ans=2*PI}
+    else if(v===3){t=`∫ sin(${m}x)·cos(${n}x) dx  [−π; π] oraliqda.`;ans=0}
+    else{t=`∫ cos²(${m}x) dx  [−π; π] oraliqda. (π ni “pi” deb yozing)`;ans=PI}}
+  else{const a0=2*rnd(1,2+L),a1=rnd(1,4+L),b1=rnd(1,4+L);
+    if(L<3){t=`f(x) = a₀/2 + a₁cos x + b₁sin x,  a₀ = ${a0}, a₁ = ${a1}, b₁ = ${b1}.  Parseval bo‘yicha (1/π)∫f² dx [−π; π] ni toping.`;ans=a0*a0/2+a1*a1+b1*b1}
+    else{const a2=rnd(1,3+L);t=`f(x) = a₀/2 + a₁cos x + b₁sin x + a₂cos 2x,  a₀ = ${a0}, a₁ = ${a1}, b₁ = ${b1}, a₂ = ${a2}.  (1/π)∫f² dx ni toping.`;ans=a0*a0/2+a1*a1+b1*b1+a2*a2}}
+  Q.cur={t,ans};$('ha-q').textContent=t;$('ha-q-ans').value='';S('mashq',`[ YANGI MASALA · DARAJA ${L} ]\n${t}`)}
+function qCheck(){if(!Q.cur)throw Error('Avval «Yangi masala» tugmasini bosing.');
+  const raw=$('ha-q-ans').value.trim().replace(',','.');if(!raw)throw Error('Javob maydonini to‘ldiring.');
+  let v;try{v=Number(raw);if(!Number.isFinite(v))v=MP()(raw)(0)}catch(e){v=NaN}
+  if(!Number.isFinite(v))throw Error('Javob son, kasr (p/q) yoki π bilan (masalan 2pi) bo‘lsin.');
+  if(Math.abs(v-Q.cur.ans)<=1e-3*Math.max(1,Math.abs(Q.cur.ans))){Q.score+=10;Q.streak++;SA('mashq','✓ To‘g‘ri javob! +10 ball.');if(Q.streak>=3&&Q.level<8){Q.level++;Q.streak=0;SA('mashq',`★ Yangi daraja: ${Q.level}`)}}
+  else{Q.streak=0;SA('mashq',`✗ Noto‘g‘ri. To‘g‘ri javob: ${fx(+Q.cur.ans.toFixed(5))}`)}
+  Q.cur=null;qStatus()}
+
+/* ---- oyna (overlay) ---- */
+const fld=(id,l,v)=>`<label class="ax-field">${l}<input id="${id}" value="${v}" autocomplete="off" spellcheck="false"></label>`;
+const btn=(m,a,t,o)=>`<button class="ax-btn${o&&o.s?' secondary':''}" data-m="${m}" data-a="${a}"${o&&o.p?' data-primary':''}>${t}</button>`;
+const outp=(m,t)=>`<div class="ax-output" id="ha-out-${m}">${t}</div>`,cv=(m,h)=>`<canvas class="af-cv" id="ha-cv-${m}"${h?` style="height:${h}px"`:''}></canvas>`;
+const sel=(id,l,o)=>`<label class="ax-field">${l}<select id="${id}">${o.map(k=>`<option>${k}</option>`).join('')}</select></label>`;
+const EXPR='Ruxsat etilgan: + − * / ^ ( ), sin cos tan exp ln sqrt abs, pi, e. Masalan: x^2*sin(x), exp(x), abs(x)−1.';
+const PANELS=[
+['fs','Furye qatori',`<div class="ax-grid">${sel('h-sig','Signal f(x), davr 2π',Object.keys(SIG))}${fld('h-n','Garmonikalar soni N (1–200)','9')}${fld('h-x0','Tekshiriladigan nuqta x₀','0')}${fld('h-fx','Maxsus f(x), x ∈ (−π; π)','exp(x)')}</div><div class="ax-actions">${btn('fs','build','Qatorni qurish',{p:1})}${btn('fs','anim','Yaqinlashish animatsiyasi (N = 1 → N)')}${btn('fs','play','♪ Yig‘indini eshitish (220 Hz)',{s:1})}${btn('fs','stop','■ To‘xtatish',{s:1})}</div><div class="ax-note">f(x) ~ a₀/2 + Σ(a_n cos nx + b_n sin nx). Koeffitsiyentlar nazariy formula (tayyor signallar) yoki sonli integrallash (maxsus f) bilan topiladi. Dirichlet teoremasi, Parseval tengligi va Gibbs hodisasi avtomatik tekshiriladi. ${EXPR}</div>${cv('fs')}${cv('fs2',200)}${outp('fs','Signalni tanlab, «Qatorni qurish» tugmasini bosing. Uzilishli signalda (to‘rtburchak to‘lqin) Gibbs hodisasiga e’tibor bering.')}`],
+['syn','Garmonikalar (tovush)',`<div class="ax-grid">${fld('h-f0','Asosiy ton f₀, Hz (20–4000)','220')}${sel('h-timb','Tembr (garmonikalar to‘plami)',Object.keys(TIMB))}${fld('h-k','Garmonikalar soni K (1–32)','8')}${fld('h-amps','Maxsus amplitudalar (A₁, A₂, …)','1, 0.5, 0.33, 0.25, 0.2')}</div><div class="ax-actions">${btn('syn','draw','To‘lqin shaklini chizish',{p:1})}${btn('syn','play','♪ Tovushni eshitish')}${btn('syn','stop','■ To‘xtatish',{s:1})}</div><div class="ax-note">y(t) = Σ A_k·sin(2π·k·f₀·t). Garmonika chastotalari k·f₀ nota va sent (1 yarim ton = 100 sent) bilan ko‘rsatiladi: 2-garmonika — oktava, 3 — kvinta, 5 — katta tersiya, 7 — “toza” kichik septimadan ~31 sent past. Eshitish uchun brauzer ovozini yoqing.</div>${cv('syn')}${cv('syn2',200)}${outp('syn','Tembrni tanlab, to‘lqin shaklini chizing. Tembrlarni almashtirib, tovushlarni solishtiring (sof sinus bilan arra tishni).')}`],
+['fft','FFT spektr',`<div class="ax-grid">${fld('h-sf','s(t) (t o‘rniga x yozing)','sin(2*pi*50*x)+0.5*sin(2*pi*120*x)')}${fld('h-fs','Diskretlash chastotasi fs, Hz','1000')}${fld('h-nn','Sanoqlar soni N (2 ning darajasi)','512')}${sel('h-win','Oyna funksiyasi',Object.keys(WIN))}${fld('h-sn','Shovqin σ (oq, Gauss)','0')}${fld('h-fa','Aliasing: sinus chastotasi f, Hz','900')}</div><div class="ax-actions">${btn('fft','run','FFT spektrni hisoblash',{p:1})}${btn('fft','alias','Aliasing (Naykvist) tajribasi')}</div><div class="ax-note">Tez Furye almashtirishi (Kuli–Tyuki, O(N·log N)): X_k = Σ x_n·e^(−2πi·kn/N). Δf = fs/N; faqat f ≤ fs/2 chastotalar ishonchli. Namuna: 50 va 120 Hz — spektrda ikkita cho‘qqi (amplitudalar 1 va 0,5). ${EXPR}</div>${cv('fft')}${cv('fft2',240)}${outp('fft','FFT spektrni hisoblash uchun tugmani bosing.')}`],
+['flt','Filtrlash',`<div class="ax-grid">${fld('f-f1','Foydali ton f₁, Hz','50')}${fld('f-a1','Amplituda A₁','1')}${fld('f-f2','Xalaqit tonu f₂, Hz','300')}${fld('f-a2','Amplituda A₂','0.8')}${fld('f-sg','Shovqin σ','0.6')}${fld('f-fs','fs, Hz','1024')}${fld('f-n','N (2 ning darajasi)','1024')}${sel('f-type','Filtr turi',Object.keys(FT))}${fld('f-c1','f_c1, Hz','120')}${fld('f-c2','f_c2, Hz (polosali filtr uchun)','200')}${fld('f-ord','Filtr tartibi n (1–20)','8')}</div><div class="ax-actions">${btn('flt','run','Filtrlash va solishtirish',{p:1})}</div><div class="ax-note">Foydali tonga xalaqit va shovqin qo‘shiladi, so‘ng signal chastota sohasida filtrlanadi. SNR (signal/shovqin nisbati, dB) kirishda va chiqishda hisoblanadi. Sinab ko‘ring: HPF (f_c1 = 200) — 50 Hz ni yo‘qotadi; BPF (f_c1 = 30, f_c2 = 80) — foydali tonni ajratadi.</div>${cv('flt')}${cv('flt2',240)}${outp('flt','Filtrlash uchun tugmani bosing.')}`],
+['ort','Ortogonallik',`<div class="ax-grid">${fld('h-m','m (0–50)','3')}${fld('h-n2','n (0–50)','5')}${sel('h-prod','Grafikda ko‘rsatiladigan ko‘paytma',['sin(mx)·sin(nx)','cos(mx)·cos(nx)','sin(mx)·cos(nx)'])}${fld('h-of','f(x)','x')}${fld('h-og','g(x)','sin(x)')}</div><div class="ax-actions">${btn('ort','int','Integrallarni hisoblash',{p:1})}${btn('ort','gram','Gram matritsasi (1, cos, sin; k ≤ 3)')}${btn('ort','dot','⟨f, g⟩ skalyar ko‘paytma')}</div><div class="ax-note">{1, cos x, sin x, cos 2x, sin 2x, …} sistemasi [−π; π] da ortogonal: Furye qatori shu sistema bo‘yicha yoyilma. Ko‘k soha — musbat, pushti soha — manfiy yuza; ular teng bo‘lsa integral 0.</div>${cv('ort')}${outp('ort','m, n ni tanlab, integrallarni hisoblang.')}`],
+['mashq','Mashq',`<div class="ax-status"><span class="ax-pill" id="ha-q-status">Daraja: 1 | Ball: 0 | Ketma-ket to‘g‘ri: 0/3</span></div><div class="ax-actions">${btn('mashq','new','Yangi masala')}${btn('mashq','reset','Qayta boshlash',{s:1})}</div><div class="ax-problem" id="ha-q">Yangi masala tugmasini bosing.</div>${fld('ha-q-ans','Javobingiz','')}<div class="ax-actions">${btn('mashq','check','Javobni tekshirish',{p:1})}</div>${outp('mashq','Furye koeffitsiyentlari, chastota va davr, Naykvist–Shennon, DFT, ortogonallik va Parseval bo‘yicha adaptiv masalalar. 3 ta ketma-ket to‘g‘ri javob — keyingi daraja.')}`]];
+
+const HA={open(){let o=$('ha-overlay');
+  if(!o){o=document.createElement('div');o.id='ha-overlay';
+    o.innerHTML=`<div id="ha-app"><header class="ax-head"><div><div class="ax-kicker">AXIOMATRIX · AMALIY BLOK 4</div><div class="ax-title">HARMONIC ANALYSIS</div><div class="ax-subtitle">Furye qatori · Garmonikalar sintezi · FFT spektr · Filtrlash · Ortogonallik · Adaptiv mashq</div></div><button class="ax-close" data-ha-close>← Orqaga qaytish</button></header>
+    <main class="ax-body"><nav class="ax-tabs">${PANELS.map((p,i)=>`<button class="ax-tab${i?'':' active'}" data-tab="${p[0]}">${p[1]}</button>`).join('')}</nav>${PANELS.map((p,i)=>`<section class="ax-panel${i?'':' active'}" data-panel="${p[0]}">${p[2]}</section>`).join('')}</main></div>`;
+    document.body.appendChild(o);
+    const close=()=>{stopAnim();stopTone();o.classList.remove('open')};
+    o.addEventListener('click',e=>{if(e.target.closest('[data-ha-close]')){close();return}
+      const tab=e.target.closest('[data-tab]');if(tab){stopAnim();o.querySelectorAll('.ax-tab').forEach(x=>x.classList.toggle('active',x===tab));o.querySelectorAll('.ax-panel').forEach(x=>x.classList.toggle('active',x.dataset.panel===tab.dataset.tab));return}
+      const b=e.target.closest('[data-a]');if(b)HA.run(b.dataset.m,b.dataset.a)});
+    o.addEventListener('keydown',e=>{if(e.key==='Escape'){close();return}
+      if(e.key==='Enter'&&e.target.tagName==='INPUT'){const p=e.target.closest('.ax-panel'),b=p&&p.querySelector('[data-primary]');if(b){e.preventDefault();b.click()}}})}
+  o.classList.add('open')},
+ run(m,a){try{ACT[m+'.'+a]()}catch(err){stopAnim();if($('ha-out-'+m))S(m,'XATO: '+err.message)}}};
+window.AXIOMATRIX_HARMONIC_ANALYSIS=HA;
+if(typeof AMALIY_BLOCKS!=='undefined'&&AMALIY_BLOCKS[3]){AMALIY_BLOCKS[3].name='Harmonic Analysis';AMALIY_BLOCKS[3].open=()=>HA.open()}
+})();
+
+
+
+/* AXIOMATRIX · Oliy matematik analiz — interaktiv amaliy laboratoriya */
+(function(){
+ const $=id=>document.getElementById(id);
+ const num=id=>{const v=Number(String($(id).value).trim().replace(',','.'));if(!Number.isFinite(v))throw Error('Kiritilgan qiymat son bo‘lishi kerak.');return v};
+ const fmt=x=>Number.isFinite(x)?String(+x.toPrecision(9)):x===Infinity?'+∞':x===-Infinity?'−∞':'aniqlanmagan';
+ const F=id=>{if(!window.AXIOMATRIX_MATH?.parse)throw Error('Matematik ifoda moduli yuklanmagan.');return window.AXIOMATRIX_MATH.parse($(id).value)};
+ const out=(id,t)=>{const e=$('oma-out-'+id);if(e)e.textContent=t};
+ const sample=(f,x)=>{const y=f(x);return Number.isFinite(y)?y:NaN};
+ function graph(id,f,a,b,mark){
+  const c=$(id);if(!c)return;const W=c.clientWidth||700,H=c.clientHeight||310,dpr=window.devicePixelRatio||1;
+  c.width=W*dpr;c.height=H*dpr;const g=c.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.fillStyle='#061222';g.fillRect(0,0,W,H);
+  const L=48,R=16,T=18,B=30,vals=[];for(let i=0;i<=500;i++){let x=a+(b-a)*i/500,y=sample(f,x);if(Number.isFinite(y)&&Math.abs(y)<1e7)vals.push(y)}
+  if(!vals.length){g.fillStyle='#9fb8d2';g.fillText('Grafikni chizish uchun aniqlangan oraliq tanlang.',20,30);return}
+  let ymin=Math.min(0,...vals),ymax=Math.max(0,...vals);if(ymax-ymin<1e-8){ymin-=1;ymax+=1}const pad=(ymax-ymin)*.12;ymin-=pad;ymax+=pad;
+  const X=x=>L+(x-a)/(b-a)*(W-L-R),Y=y=>H-B-(y-ymin)/(ymax-ymin)*(H-T-B);
+  g.strokeStyle='#17334e';g.lineWidth=1;for(let i=0;i<=8;i++){let x=L+i*(W-L-R)/8;g.beginPath();g.moveTo(x,T);g.lineTo(x,H-B);g.stroke()}for(let i=0;i<=6;i++){let y=T+i*(H-T-B)/6;g.beginPath();g.moveTo(L,y);g.lineTo(W-R,y);g.stroke()}
+  g.strokeStyle='#5e7897';g.lineWidth=1.3;if(ymin<0&&ymax>0){g.beginPath();g.moveTo(L,Y(0));g.lineTo(W-R,Y(0));g.stroke()}if(a<0&&b>0){g.beginPath();g.moveTo(X(0),T);g.lineTo(X(0),H-B);g.stroke()}
+  g.strokeStyle='#38bdf8';g.lineWidth=2.4;g.beginPath();let started=false;for(let i=0;i<=700;i++){let x=a+(b-a)*i/700,y=sample(f,x);if(!Number.isFinite(y)||y<ymin-pad*4||y>ymax+pad*4){started=false;continue}if(!started){g.moveTo(X(x),Y(y));started=true}else g.lineTo(X(x),Y(y))}g.stroke();
+  if(mark&&Number.isFinite(mark.x)&&Number.isFinite(mark.y)){g.fillStyle='#fbbf24';g.beginPath();g.arc(X(mark.x),Y(mark.y),5,0,Math.PI*2);g.fill()}
+  g.fillStyle='#9fb8d2';g.font='11px ui-monospace,monospace';g.fillText('x: '+fmt(a)+' … '+fmt(b),L,H-9);g.fillText('y: '+fmt(ymin)+' … '+fmt(ymax),L+8,T+12);
+ }
+ const panels=[
+ ['limit','Limit','Nuqtadagi limitni chap va o‘ng yaqinlashishlar, qiymatlar jadvali va grafik orqali sonli tekshirish.'],
+ ['derivative','Hosila','Markaziy ayirma, chap/o‘ng hosila, ikkinchi hosila va urinma tenglamasini hisoblash.'],
+ ['integral','Integral','Simpson usuli, trapetsiya usuli va o‘rta nuqtalar usuli bilan aniq integralni taqribiy hisoblash.'],
+ ['taylor','Teylor qatori','Funksiyaning berilgan nuqta atrofidagi Teylor ko‘phadini sonli hosilalar orqali qurish.'],
+ ['sequence','Ketma-ketlik','Ketma-ketlik hadlari, yaqinlashish taxmini va limitga yaqinlashish jadvalini tahlil qilish.'],
+ ['graph','Grafik tahlili','Funksiya grafigi, aniqlanishdagi uzilishlar va tanlangan nuqtadagi qiymatni ko‘rish.']
+ ];
+ function field(id,label,val){return `<label class="oma-field">${label}<input id="oma-${id}" value="${val}" autocomplete="off"></label>`}
+ function panel(id,title,desc,fields,button,canvas=true){return `<section class="oma-panel${id==='limit'?' active':''}" data-oma-panel="${id}"><h3>${title}</h3><p class="oma-desc">${desc}</p><div class="oma-grid">${fields}</div><div class="oma-actions"><button class="oma-btn" data-oma-action="${id}">${button}</button><button class="oma-btn secondary" data-oma-reset="${id}">Namuna qiymatlar</button></div><div class="oma-output" id="oma-out-${id}">Hisoblash uchun qiymatlarni kiriting va tugmani bosing.</div>${canvas?`<canvas class="oma-canvas" id="oma-cv-${id}"></canvas>`:''}<div class="oma-note">Eslatma: natijalar sonli/taqribiy usullar asosida hisoblanadi. Nazariy xulosa uchun matematik shartlarni ham tekshiring.</div></section>`}
+ const defaults={
+ limit:{f:'(x^2-1)/(x-1)',x:'1',a:'-2',b:'2'},
+ derivative:{f:'x^3-2*x^2+3*x',x:'2',a:'-1',b:'4'},
+ integral:{f:'x^2+2*x',a:'0',b:'3',n:'1000'},
+ taylor:{f:'sin(x)',x:'0',n:'5',h:'0.1'},
+ sequence:{f:'(n^2+1)/(2*n^2+3)',n:'10',count:'8'},
+ graph:{f:'sin(x)*exp(-0.15*x)',a:'-8',b:'8',x:'1'}
+ };
+ function setDefaults(id){Object.entries(defaults[id]).forEach(([k,v])=>{const e=$('oma-'+k);if(e)e.value=v})}
+ function open(){
+  let o=$('oma-overlay');if(!o){
+   o=document.createElement('div');o.id='oma-overlay';
+   const content=panels.map(p=>p[0]==='limit'?panel('limit','Limitni hisoblash',p[2],field('f','f(x)','(x^2-1)/(x-1)')+field('x','Limit nuqtasi x₀','1')+field('a','Grafik chap chegarasi','-2')+field('b','Grafik o‘ng chegarasi','2'),'Limitni tahlil qilish'):
+   p[0]==='derivative'?panel('derivative','Hosilani sonli hisoblash',p[2],field('f','f(x)','x^3-2*x^2+3*x')+field('x','x₀ nuqta','2')+field('a','Grafik chap chegarasi','-1')+field('b','Grafik o‘ng chegarasi','4'),'Hosilani hisoblash'):
+   p[0]==='integral'?panel('integral','Aniq integral',p[2],field('f','f(x)','x^2+2*x')+field('a','Quyi chegara a','0')+field('b','Yuqori chegara b','3')+field('n','Bo‘linishlar soni (juft)','1000'),'Integralni hisoblash'):
+   p[0]==='taylor'?panel('taylor','Teylor ko‘phadi',p[2],field('f','f(x)','sin(x)')+field('x','Markaz x₀','0')+field('n','Ko‘phad darajasi (0–8)','5')+field('h','Tekshirish qadami h','0.1'),'Teylor ko‘phadini qurish'):
+   p[0]==='sequence'?panel('sequence','Sonli ketma-ketlik',p[2],field('f','aₙ ifodasi (n orqali)','(n^2+1)/(2*n^2+3)')+field('n','Boshlang‘ich n','10')+field('count','Hadlar soni','8'),'Ketma-ketlikni tahlil qilish',false):
+   panel('graph','Funksiya grafigi',p[2],field('f','f(x)','sin(x)*exp(-0.15*x)')+field('a','Chap chegara','-8')+field('b','O‘ng chegara','8')+field('x','Nuqta x₀','1'),'Grafikni chizish'));
+   o.innerHTML=`<div id="oma-app"><header class="oma-head"><div><div class="oma-kicker">AXIOMATRIX · OLiy MATEMATIK ANALIZ</div><div class="oma-title">OLIY MATEMATIK ANALIZ</div><div class="oma-subtitle">Limitlar · Differensial hisob · Integral hisob · Teylor qatori · Ketma-ketliklar · Grafik tahlili</div></div><button class="oma-close" data-oma-close>← Orqaga qaytish</button></header><main class="oma-body"><div class="oma-tabs">${panels.map((p,i)=>`<button class="oma-tab${i?'':' active'}" data-oma-tab="${p[0]}">${['∑','ƒ′','∫','Σ','aₙ','⌁'][i]} ${p[1]}</button>`).join('')}</div>${content}</main></div>`;
+   document.body.appendChild(o);
+   o.addEventListener('click',e=>{
+    if(e.target.closest('[data-oma-close]')){o.classList.remove('open');return}
+    const tab=e.target.closest('[data-oma-tab]');if(tab){o.querySelectorAll('.oma-tab').forEach(x=>x.classList.toggle('active',x===tab));o.querySelectorAll('.oma-panel').forEach(x=>x.classList.toggle('active',x.dataset.omaPanel===tab.dataset.omaTab));return}
+    const reset=e.target.closest('[data-oma-reset]');if(reset){setDefaults(reset.dataset.omaReset);out(reset.dataset.omaReset,'Namuna qiymatlar tiklandi. Hisoblash tugmasini bosing.');return}
+    const act=e.target.closest('[data-oma-action]');if(act)run(act.dataset.omaAction);
+   });
+   o.addEventListener('keydown',e=>{if(e.key==='Escape')o.classList.remove('open');if(e.key==='Enter'&&e.target.tagName==='INPUT'){const p=e.target.closest('.oma-panel'),b=p&&p.querySelector('[data-oma-action]');if(b){e.preventDefault();b.click()}}});
+   window.addEventListener('resize',()=>{if(o.classList.contains('open')){const p=o.querySelector('.oma-panel.active');if(p){const id=p.dataset.omaPanel;if(id==='graph')run('graph')}}});
+  }
+  o.classList.add('open');
+ }
+ function run(id){try{
+  if(id==='limit'){
+   const f=F('oma-f'),x=num('oma-x'),a=num('oma-a'),b=num('oma-b');if(!(a<b&&x>=a&&x<=b))throw Error('Grafik chegaralari a < b va x₀ shu oraliqda bo‘lsin.');
+   const hs=[.1,.01,.001,.0001,.00001],rows=[];hs.forEach(h=>{let l=sample(f,x-h),r=sample(f,x+h);rows.push(`h=${h}: chap f(x₀−h)=${fmt(l)} | o‘ng f(x₀+h)=${fmt(r)}`)});
+   const l=sample(f,x-1e-6),r=sample(f,x+1e-6),same=Number.isFinite(l)&&Number.isFinite(r)&&Math.abs(l-r)<1e-3*(1+Math.max(Math.abs(l),Math.abs(r)));
+   out(id,`[ LIMIT TAHLILI ]\nf(x) = ${$('oma-f').value}\nx₀ = ${fmt(x)}\n\n${rows.join('\n')}\n\nChap limit ≈ ${fmt(l)}\nO‘ng limit ≈ ${fmt(r)}\nXulosa: ${same?'ikki tomonlama limit mavjud bo‘lishi mumkin: '+fmt((l+r)/2):'chap va o‘ng limitlar farqli yoki funksiya nuqtaga yaqin aniqlanmagan.'}\n\nEslatma: bu sonli tekshiruv; qat’iy isbot alohida bajariladi.`);
+   graph('oma-cv-limit',f,a,b,{x,y:(l+r)/2});
+  }
+  if(id==='derivative'){
+   const f=F('oma-f'),x=num('oma-x'),a=num('oma-a'),b=num('oma-b'),y=sample(f,x),h=1e-4;if(!Number.isFinite(y))throw Error('f(x₀) aniqlanmagan.');
+   const left=(y-f(x-h))/h,right=(f(x+h)-y)/h,d=(f(x+h)-f(x-h))/(2*h),d2=(f(x+h)-2*y+f(x-h))/(h*h),inter=y-d*x;
+   out(id,`[ HOSILA TAHLILI ]\nf(x) = ${$('oma-f').value}, x₀ = ${fmt(x)}\nf(x₀) = ${fmt(y)}\nChap hosila ≈ ${fmt(left)}\nO‘ng hosila ≈ ${fmt(right)}\nf′(x₀) ≈ ${fmt(d)}\nf″(x₀) ≈ ${fmt(d2)}\n\nUrinma tenglamasi:\ny − ${fmt(y)} = ${fmt(d)}(x − ${fmt(x)})\n yoki y = ${fmt(d)}x + ${fmt(inter)}\n\nXulosa: ${Math.abs(left-right)<1e-2*(1+Math.abs(d))?'chap va o‘ng hosilalar mos — hosila mavjud bo‘lishi mumkin.':'chap va o‘ng hosilalar sezilarli farq qiladi — hosila mavjud emas bo‘lishi mumkin.'}`);
+   graph('oma-cv-derivative',f,a,b,{x,y});
+  }
+  if(id==='integral'){
+   const f=F('oma-f'),a=num('oma-a'),b=num('oma-b');let n=Math.round(num('oma-n'));if(a===b){out(id,'Chegaralar teng: integral = 0.');return}if(n<2||n>200000)throw Error('Bo‘linishlar soni 2–200000 oralig‘ida bo‘lsin.');if(n%2)n++;
+   const h=(b-a)/n;let s=f(a)+f(b),trap=(f(a)+f(b))/2;for(let i=1;i<n;i++){const y=f(a+i*h);if(!Number.isFinite(y))throw Error('Integrallash oralig‘ida funksiya aniqlanmagan.');s+=(i%2?4:2)*y;trap+=(i%2?1:1)*y}
+   const simp=s*h/3;let mid=0;for(let i=0;i<n;i++)mid+=f(a+(i+.5)*h)*h;
+   out(id,`[ ANIQL INTEGRAL ]\n∫[${fmt(a)}; ${fmt(b)}] (${ $('oma-f').value }) dx\nBo‘linishlar soni: ${n}\nQadam h = ${fmt(h)}\n\nSimpson usuli ≈ ${fmt(simp)}\nTrapetsiya usuli ≈ ${fmt(trap*h)}\nO‘rta nuqtalar usuli ≈ ${fmt(mid)}\n\nUsullar orasidagi farq: ${fmt(Math.max(Math.abs(simp-trap*h),Math.abs(simp-mid)))}\nNatija taqribiy; aniqlik n ortishi va funksiya silliqligiga bog‘liq.`);
+   graph('oma-cv-integral',f,Math.min(a,b)-.1*Math.abs(b-a),Math.max(a,b)+.1*Math.abs(b-a));
+  }
+  if(id==='taylor'){
+   const f=F('oma-f'),x=num('oma-x'),n=Math.round(num('oma-n')),h=num('oma-h');if(n<0||n>8)throw Error('Daraja 0 dan 8 gacha bo‘lsin.');if(h===0)throw Error('h nol bo‘lmasin.');
+   const deriv=(g,z,step)=> (g(z+2*step)-8*g(z+step)+8*g(z-step)-g(z-2*step))/(12*step);
+   let g=f,coeff=[],fact=1;for(let k=0;k<=n;k++){if(k>0){const old=g;g=z=>deriv(old,z,1e-3)}if(k>0)fact*=k;const c=g(x)/fact;if(!Number.isFinite(c))throw Error('Hosila koeffitsiyentini hisoblab bo‘lmadi.');coeff.push(c)}
+   const poly=t=>coeff.reduce((sum,c,k)=>sum+c*Math.pow(t-x,k),0),actual=f(x+h);
+   out(id,`[ TEYLOR KO‘PHADI ]\nf(x) = ${$('oma-f').value}\nMarkaz x₀ = ${fmt(x)}, daraja n = ${n}\n\nP${n}(x) = ${coeff.map((c,k)=>`(${fmt(c)})·(x − ${fmt(x)})^${k}`).join(' + ')}\n\nx = x₀ + h = ${fmt(x+h)}\nTeylor yaqinlashuvi: ${fmt(poly(x+h))}\nFunksiya qiymati: ${fmt(actual)}\nAbsolyut xatolik: ${fmt(Math.abs(poly(x+h)-actual))}\n\nKoeffitsiyentlar sonli hosilalar orqali olingan, shu sababli natija taqribiy.`);
+   graph('oma-cv-taylor',f,x-2*Math.abs(h||1),x+2*Math.abs(h||1),{x:x+h,y:actual});
+  }
+  if(id==='sequence'){
+   const expr=$('oma-f').value,n0=Math.round(num('oma-n')),count=Math.round(num('oma-count'));if(!expr.trim())throw Error('aₙ ifodasini kiriting.');if(n0<1||count<2||count>30)throw Error('n ≥ 1, hadlar soni 2–30 oralig‘ida bo‘lsin.');
+   const parseN=n=>{const safe=expr.replace(/\bn\b/g,String(n));return window.AXIOMATRIX_MATH.parse(safe)(0)};
+   const vals=Array.from({length:count},(_,i)=>({n:n0+i,a:parseN(n0+i)}));if(vals.some(v=>!Number.isFinite(v.a)))throw Error('Ketma-ketlikning ayrim hadlari aniqlanmagan.');
+   const dif=vals.slice(1).map((v,i)=>v.a-vals[i].a),last=vals.slice(-Math.min(4,vals.length)).map(v=>v.a),stable=Math.max(...last)-Math.min(...last);
+   out(id,`[ KETMA-KETLIK TAHLILI ]\naₙ = ${expr}\n\n${vals.map(v=>`a${v.n} = ${fmt(v.a)}`).join('\n')}\n\nOxirgi hadlar oralig‘i: ${fmt(stable)}\nOxirgi ayirmalar: ${dif.slice(-4).map(fmt).join(', ')}\nSonli kuzatuv: ${stable<1e-3*(1+Math.abs(last[last.length-1]))?'qiymatlar barqarorlashmoqda — chekli limitga yaqinlashish ehtimoli bor.':dif.every(d=>d>=0)?'berilgan kesmada o‘suvchi ko‘rinadi.':dif.every(d=>d<=0)?'berilgan kesmada kamayuvchi ko‘rinadi.':'berilgan kesmada monotonlik kuzatilmadi.'}\n\nBu xulosa faqat ko‘rsatilgan hadlar bo‘yicha taxmin; yaqinlashish isboti emas.`);
+  }
+  if(id==='graph'){
+   const f=F('oma-f'),a=num('oma-a'),b=num('oma-b'),x=num('oma-x');if(!(a<b))throw Error('Chap chegara o‘ng chegaradan kichik bo‘lsin.');const y=sample(f,x);
+   out(id,`[ FUNKSIYA GRAFIGI ]\nf(x) = ${$('oma-f').value}\nOraliq: [${fmt(a)}; ${fmt(b)}]\nf(${fmt(x)}) = ${fmt(y)}\n\nGrafikdagi uzilishlar, asimptotalar va aniqlanish sohasi ifodaning xususiyatlariga bog‘liq. Grafik sonli nuqtalar orqali chiziladi.`);
+   graph('oma-cv-graph',f,a,b,Number.isFinite(y)?{x,y}:null);
+  }
+ }catch(e){out(id,'XATOLIK: '+e.message)}}
+ window.AXIOMATRIX_OLIY_ANALIZ={open,run};
+ // Mavjud 5-blokdagi Oliy matematik analiz kartasini ishlaydigan modulga ulaymiz.
+ if(typeof AMALIY_BLOCKS!=='undefined'&&AMALIY_BLOCKS[4]){
+  AMALIY_BLOCKS[4].name='Oliy matematik analiz';
+  AMALIY_BLOCKS[4].open=()=>open();
+ }
+})();
+
+
+
+/* AXIOMATRIX · Geometrik strukturalar — interaktiv amaliy laboratoriya */
+(function(){
+ const $=id=>document.getElementById(id);
+ const n=id=>{const v=Number($(id)?.value);if(!Number.isFinite(v))throw Error("Barcha maydonlarga to‘g‘ri son kiriting.");return v};
+ const f=v=>Number(v.toFixed(6)).toString();
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const tabs=[
+  ["vector","⟶ Vektorlar"],["plane","⌖ Koordinatalar"],["line","／ To‘g‘ri chiziq"],
+  ["circle","◯ Aylana"],["solid","◇ Fazoviy geometriya"],["transform","↗ Transformatsiya"]
+ ];
+ const panels=`
+ <section class="gstr-panel active" data-gstr-panel="vector"><h3>Vektorlar algebrasi</h3><p class="gstr-desc">Ikki vektor ustida amallar, skalyar ko‘paytma, uzunlik va ular orasidagi burchakni hisoblang.</p>
+ <div class="gstr-grid">
+ ${["aₓ","aᵧ","a_z","bₓ","bᵧ","b_z"].map((x,i)=>`<label class="gstr-field">${x}<input id="gs-v${i}" type="number" step="any" value="${[2,1,0,1,3,0][i]}"></label>`).join("")}
+ </div><div class="gstr-actions"><button class="gstr-btn" data-gstr-calc="vector">Hisoblash</button></div><div class="gstr-result" id="gs-vector-out">Natija shu yerda ko‘rinadi.</div></section>
+ <section class="gstr-panel" data-gstr-panel="plane"><h3>Tekislikdagi koordinatalar</h3><p class="gstr-desc">Ikki nuqta orasidagi masofa, kesma o‘rtasi va uchburchak yuzini toping.</p>
+ <div class="gstr-grid">${["x₁","y₁","x₂","y₂","x₃","y₃"].map((x,i)=>`<label class="gstr-field">${x}<input id="gs-p${i}" type="number" step="any" value="${[1,2,5,6,3,1][i]}"></label>`).join("")}</div>
+ <div class="gstr-actions"><button class="gstr-btn" data-gstr-calc="plane">Hisoblash</button></div><div class="gstr-result" id="gs-plane-out">Natija shu yerda ko‘rinadi.</div></section>
+ <section class="gstr-panel" data-gstr-panel="line"><h3>To‘g‘ri chiziq tenglamasi</h3><p class="gstr-desc">Ikki nuqta orqali o‘tuvchi chiziq tenglamasi, qiyalik koeffitsiyenti va kesishish nuqtalarini aniqlang.</p>
+ <div class="gstr-grid">${["x₁","y₁","x₂","y₂"].map((x,i)=>`<label class="gstr-field">${x}<input id="gs-l${i}" type="number" step="any" value="${[1,2,5,6][i]}"></label>`).join("")}</div>
+ <div class="gstr-actions"><button class="gstr-btn" data-gstr-calc="line">Tenglamani topish</button></div><div class="gstr-result" id="gs-line-out">Natija shu yerda ko‘rinadi.</div></section>
+ <section class="gstr-panel" data-gstr-panel="circle"><h3>Aylana va doira</h3><p class="gstr-desc">Markaz koordinatalari va radius orqali aylana tenglamasi, uzunligi hamda doira yuzini hisoblang.</p>
+ <div class="gstr-grid"><label class="gstr-field">Markaz x₀<input id="gs-cx" type="number" step="any" value="2"></label><label class="gstr-field">Markaz y₀<input id="gs-cy" type="number" step="any" value="-1"></label><label class="gstr-field">Radius r<input id="gs-cr" type="number" min="0" step="any" value="4"></label></div>
+ <div class="gstr-actions"><button class="gstr-btn" data-gstr-calc="circle">Hisoblash</button></div><div class="gstr-result" id="gs-circle-out">Natija shu yerda ko‘rinadi.</div></section>
+ <section class="gstr-panel" data-gstr-panel="solid"><h3>Fazoviy geometriya</h3><p class="gstr-desc">Kub, to‘g‘ri burchakli parallelepiped, silindr, konus va shar uchun asosiy o‘lchamlarni hisoblang.</p>
+ <div class="gstr-grid"><label class="gstr-field">Jism turi<select id="gs-stype"><option value="cube">Kub</option><option value="box">Parallelepiped</option><option value="cylinder">Silindr</option><option value="cone">Konus</option><option value="sphere">Shar</option></select></label><label class="gstr-field">a / radius<input id="gs-sa" type="number" min="0" step="any" value="3"></label><label class="gstr-field">b<input id="gs-sb" type="number" min="0" step="any" value="4"></label><label class="gstr-field">c / balandlik<input id="gs-sc" type="number" min="0" step="any" value="5"></label></div>
+ <div class="gstr-actions"><button class="gstr-btn" data-gstr-calc="solid">Hisoblash</button></div><div class="gstr-result" id="gs-solid-out">Natija shu yerda ko‘rinadi.</div></section>
+ <section class="gstr-panel" data-gstr-panel="transform"><h3>Geometrik almashtirishlar</h3><p class="gstr-desc">Nuqtani koordinata boshiga nisbatan aylantirish, siljitish va masshtablash amallarini bajaring.</p>
+ <div class="gstr-grid"><label class="gstr-field">Nuqta x<input id="gs-tx" type="number" step="any" value="2"></label><label class="gstr-field">Nuqta y<input id="gs-ty" type="number" step="any" value="1"></label><label class="gstr-field">Burchak (°)<input id="gs-ta" type="number" step="any" value="45"></label><label class="gstr-field">Siljitish Δx<input id="gs-tdx" type="number" step="any" value="1"></label><label class="gstr-field">Siljitish Δy<input id="gs-tdy" type="number" step="any" value="2"></label><label class="gstr-field">Masshtab k<input id="gs-tk" type="number" step="any" value="2"></label></div>
+ <div class="gstr-actions"><button class="gstr-btn" data-gstr-calc="transform">Almashtirish</button></div><div class="gstr-result" id="gs-transform-out">Natija shu yerda ko‘rinadi.</div></section>`;
+ function open(){
+  let o=$("gstr-overlay");if(!o){o=document.createElement("div");o.id="gstr-overlay";document.body.appendChild(o)}
+  o.innerHTML=`<div id="gstr-app"><header class="gstr-head"><div><div class="gstr-kicker">AXIOMATRIX · AMALIY LABORATORIYA</div><div class="gstr-title">GEOMETRIK STRUKTURALAR</div><div class="gstr-sub">Analitik geometriya · Vektorlar · Fazoviy jismlar · Geometrik almashtirishlar</div></div><button class="gstr-close" data-gstr-close>← Orqaga qaytish</button></header><main class="gstr-body"><div class="gstr-intro"><span class="gstr-pill">6 ta interaktiv bo‘lim</span><span class="gstr-pill">Formulalar va hisoblashlar</span><span class="gstr-pill">Amaliy natijalar</span></div><nav class="gstr-tabs">${tabs.map((t,i)=>`<button class="gstr-tab${i===0?' active':''}" data-gstr-tab="${t[0]}">${t[1]}</button>`).join("")}</nav>${panels}<p class="gstr-note">Eslatma: natijalar kiritilgan qiymatlar asosida hisoblanadi. O‘lchov birliklari foydalanuvchi tomonidan belgilanadi.</p></main></div>`;
+  o.classList.add("open");o.onclick=e=>{
+   if(e.target.closest("[data-gstr-close]")){o.classList.remove("open");return}
+   const tb=e.target.closest("[data-gstr-tab]");if(tb){o.querySelectorAll(".gstr-tab").forEach(x=>x.classList.toggle("active",x===tb));o.querySelectorAll(".gstr-panel").forEach(x=>x.classList.toggle("active",x.dataset.gstrPanel===tb.dataset.gstrTab));return}
+   const cb=e.target.closest("[data-gstr-calc]");if(cb)calc(cb.dataset.gstrCalc);
+  };
+  document.onkeydown=function(e){if(e.key==="Escape"&&o.classList.contains("open"))o.classList.remove("open")};
+ }
+ function put(id,s){const el=$(id);if(el)el.textContent=s}
+ function calc(id){try{
+  if(id==="vector"){let a=Array.from({length:3},(_,i)=>n("gs-v"+i)),b=Array.from({length:3},(_,i)=>n("gs-v"+(i+3))),dot=a.reduce((s,v,i)=>s+v*b[i],0),la=Math.hypot(...a),lb=Math.hypot(...b),cross=[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],ang=la*lb?Math.acos(Math.max(-1,Math.min(1,dot/(la*lb))))*180/Math.PI:NaN;
+   put("gs-vector-out",`a + b = (${a.map((v,i)=>f(v+b[i])).join("; ")})\na − b = (${a.map((v,i)=>f(v-b[i])).join("; ")})\na · b = ${f(dot)}\n|a| = ${f(la)}   |b| = ${f(lb)}\na × b = (${cross.map(f).join("; ")})\nVektorlar orasidagi burchak = ${f(ang)}°`)}
+  if(id==="plane"){let [x1,y1,x2,y2,x3,y3]=Array.from({length:6},(_,i)=>n("gs-p"+i)),d=Math.hypot(x2-x1,y2-y1),mx=(x1+x2)/2,my=(y1+y2)/2,area=Math.abs((x2-x1)*(y3-y1)-(y2-y1)*(x3-x1))/2;
+   put("gs-plane-out",`AB masofa = ${f(d)}\nAB kesmaning o‘rtasi M = (${f(mx)}; ${f(my)})\nUchburchak yuzasi S = ${f(area)}\nDeterminant = ${f((x2-x1)*(y3-y1)-(y2-y1)*(x3-x1))}`)}
+  if(id==="line"){let [x1,y1,x2,y2]=Array.from({length:4},(_,i)=>n("gs-l"+i)),dx=x2-x1,dy=y2-y1;if(Math.abs(dx)+Math.abs(dy)<1e-12)throw Error("Ikki nuqta ustma-ust tushmasligi kerak.");let A=y1-y2,B=x2-x1,C=x1*y2-x2*y1,g=Math.hypot(A,B),m=Math.abs(dx)<1e-12?null:dy/dx;
+   put("gs-line-out",`Umumiy tenglama: ${f(A)}x + ${f(B)}y + ${f(C)} = 0\nQiyalik koeffitsiyenti: ${m===null?"aniqlanmagan (vertikal chiziq)":f(m)}\n${m===null?`Chiziq: x = ${f(x1)}`:`y = ${f(m)}x + ${f(y1-m*x1)}`}\nOx bilan kesishish: ${Math.abs(A)>1e-12?`(${f(-C/A)}; 0)`:"mavjud emas"}\nOy bilan kesishish: ${Math.abs(B)>1e-12?`(0; ${f(-C/B)})`:"mavjud emas"}\nNormal koeffitsiyent normasi: ${f(g)}`)}
+  if(id==="circle"){let x=n("gs-cx"),y=n("gs-cy"),r=n("gs-cr");if(r<0)throw Error("Radius manfiy bo‘lishi mumkin emas.");put("gs-circle-out",`Aylana tenglamasi: (x − ${f(x)})² + (y − ${f(y)})² = ${f(r*r)}\nDiametr: ${f(2*r)}\nAylana uzunligi: L = 2πr = ${f(2*Math.PI*r)}\nDoira yuzi: S = πr² = ${f(Math.PI*r*r)}\nMarkaz: O(${f(x)}; ${f(y)})`)}
+  if(id==="solid"){let t=$("gs-stype").value,a=n("gs-sa"),b=n("gs-sb"),c=n("gs-sc");if(a<=0||((t==="box")&&(b<=0||c<=0))||((t==="cylinder"||t==="cone")&&c<=0))throw Error("Barcha o‘lchamlar musbat bo‘lishi kerak.");let V,S,D;
+   if(t==="cube"){V=a**3;S=6*a*a;D=a*Math.sqrt(3)}
+   if(t==="box"){V=a*b*c;S=2*(a*b+a*c+b*c);D=Math.hypot(a,b,c)}
+   if(t==="cylinder"){V=Math.PI*a*a*c;S=2*Math.PI*a*(a+c);D=Math.hypot(2*a,c)}
+   if(t==="cone"){let l=Math.hypot(a,c);V=Math.PI*a*a*c/3;S=Math.PI*a*(a+l);D=l}
+   if(t==="sphere"){V=4*Math.PI*a**3/3;S=4*Math.PI*a*a;D=2*a}
+   put("gs-solid-out",`Hajm V = ${f(V)}\nTo‘la sirt yuzi S = ${f(S)}\n${t==="cone"?"Yasovchi l":t==="sphere"?"Diametr d":"Asosiy diagonal / diametr"} = ${f(D)}\nπ ≈ ${f(Math.PI)}`)}
+  if(id==="transform"){let x=n("gs-tx"),y=n("gs-ty"),a=n("gs-ta")*Math.PI/180,dx=n("gs-tdx"),dy=n("gs-tdy"),k=n("gs-tk");if(k===0)throw Error("Masshtab koeffitsiyenti 0 bo‘lmasin.");let xr=x*Math.cos(a)-y*Math.sin(a),yr=x*Math.sin(a)+y*Math.cos(a);put("gs-transform-out",`Boshlang‘ich nuqta: P(${f(x)}; ${f(y)})\n${f(n("gs-ta"))}° ga aylantirish: P₁(${f(xr)}; ${f(yr)})\nSiljitishdan keyin: P₂(${f(x+dx)}; ${f(y+dy)})\nMasshtablashdan keyin: P₃(${f(k*x)}; ${f(k*y)})\nAylantirish matritsasi: [ cos α  −sin α ; sin α  cos α ]`)}
+ }catch(e){put("gs-"+id+"-out","XATOLIK: "+e.message)}}
+ window.AXIOMATRIX_GEOMETRIK_STRUKTURALAR={open,calc};
+ if(typeof AMALIY_BLOCKS!=="undefined"&&AMALIY_BLOCKS[5]){AMALIY_BLOCKS[5].name="Geometrik strukturalar";AMALIY_BLOCKS[5].open=open}
+})();
+
+
 function renderAmaliy(){
   const el=document.getElementById('amaliy-content');
   el.innerHTML='<div class="grid">'+AMALIY_BLOCKS.map((b,i)=>'<button class="card" data-amaliy="'+i+'" aria-label="'+b.name+'"><img src="'+b.img+'" alt=""></button>').join('')+'</div>';
@@ -1407,6 +2252,106 @@ document.getElementById('theme').addEventListener('click',()=>{
 try{const s=localStorage.getItem('ax-theme');if(s)root.dataset.theme=s}catch(e){}
 
 showFrame(location.hash.slice(1)||'home');
+</script>
+<script id="axiomatrix-pro-design-js">
+/* AXIOMATRIX · dizayn qatlami (faqat vizual). Mavjud mantiqqa tegmaydi. */
+(function(){
+  'use strict';
+  var home=document.getElementById('home'); if(!home) return;
+  var title=home.querySelector('.title'), actions=home.querySelector('.actions');
+  var reduce=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function el(tag,cls,html){var e=document.createElement(tag); if(cls) e.className=cls; if(html!=null) e.innerHTML=html; return e;}
+
+  /* umumiy yorug‘lik dog‘lari (barcha sahifalar orqasida) */
+  var bgRef=document.querySelector('.bg');
+  ['a','b','c'].forEach(function(k){ document.body.insertBefore(el('div','mf-glow '+k), bgRef?bgRef.nextSibling:document.body.firstChild); });
+
+  /* bosh sahifa: canvas, yuqori panel, eyebrow, aylanuvchi so‘z */
+  var cv=el('canvas','mf-bg'); cv.setAttribute('aria-hidden','true'); home.insertBefore(cv,home.firstChild);
+  var nav=el('header','mf-nav',
+    '<a class="mf-brand" href="#" aria-label="AXIOMATRIX"><span class="mf-orb" aria-hidden="true"></span><span>AXIOMATRI<span class="x">X</span></span></a>'+
+    '<nav class="mf-links" aria-label="Tezkor havolalar"></nav>');
+  nav.querySelector('.mf-brand').addEventListener('click',function(e){e.preventDefault(); home.scrollTo({top:0,behavior:'smooth'});});
+  var links=nav.querySelector('.mf-links');
+  [].forEach.call(actions.querySelectorAll('[data-go]'),function(b){
+    var l=el('button','mf-link'); l.type='button';
+    l.setAttribute('data-go',b.getAttribute('data-go'));          /* mavjud navigatsiya handleri ishlaydi */
+    l.textContent=b.textContent.trim().replace(/\s+/g,' ').toLowerCase().replace(/(^|\s)\S/g,function(m){return m.toUpperCase();});
+    links.appendChild(l);
+  });
+  home.insertBefore(nav,canvasNext());
+  function canvasNext(){return cv.nextSibling;}
+  var eb=el('span','mf-eyebrow','RAQAMLI MATEMATIK TA’LIM PLATFORMASI');
+  home.insertBefore(eb,title);
+  var sub=el('p','mf-sub','Bir joyda: <b class="mf-rot">Ma’ruzalar</b>');
+  title.parentNode.insertBefore(sub,title.nextSibling);
+  var rot=sub.querySelector('.mf-rot');
+  var words=['Ma’ruzalar','Amaliy mashg’ulotlar','AI integratsiya','Test topshiriqlari'], wi=0;
+  if(!reduce) setInterval(function(){
+    if(!home.classList.contains('active')) return;
+    rot.classList.add('out');
+    setTimeout(function(){ wi=(wi+1)%words.length; rot.textContent=words[wi]; rot.classList.remove('out'); },360);
+  },2600);
+
+  /* kartalar: yorug‘lik dog‘i va yengil 3D burilish */
+  [].forEach.call(actions.querySelectorAll('.btn'),function(b){
+    b.addEventListener('pointermove',function(e){
+      var r=b.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top;
+      b.style.setProperty('--mx',x+'px'); b.style.setProperty('--my',y+'px');
+      if(!reduce){ b.style.setProperty('--ry',((x/r.width-.5)*8).toFixed(2)+'deg'); b.style.setProperty('--rx',((.5-y/r.height)*8).toFixed(2)+'deg'); }
+    });
+    b.addEventListener('pointerleave',function(){ b.style.removeProperty('--rx'); b.style.removeProperty('--ry'); });
+  });
+
+  /* canvas: suzuvchi belgilar va tugunlar tarmog‘i (mavzu ranglariga moslashadi) */
+  var ctx=cv.getContext('2d'); if(!ctx) return;
+  var G=['π','∑','∫','√','∞','x²','f(x)','Δ','θ','λ','≈','∂','φ','eˣ','sin x','lim','n!','Ω','∇','σ','⌀','∈'];
+  var W=0,H=0,P=[],t=0,k=0,mx=0,pal=[[79,124,255],[242,184,75],[154,168,199]];
+  function hex(c){c=(c||'').trim(); var m=/^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(c); if(!m) return null; var h=m[1]; if(h.length===3) h=h.replace(/./g,'$&$&'); return [parseInt(h.substr(0,2),16),parseInt(h.substr(2,2),16),parseInt(h.substr(4,2),16)];}
+  function readPalette(){
+    var cs=getComputedStyle(document.documentElement);
+    var b=hex(cs.getPropertyValue('--blue')),g=hex(cs.getPropertyValue('--gold')),m=hex(cs.getPropertyValue('--mute'));
+    if(b&&g&&m) pal=[b,g,m];
+  }
+  function mk(init){
+    return {x:Math.random()*W,y:init?Math.random()*H:H+40,s:14+Math.random()*24,v:.12+Math.random()*.34,
+            a:.1+Math.random()*.2,g:G[(Math.random()*G.length)|0],ph:Math.random()*6.28,
+            ci:Math.random()<.4?1:(Math.random()<.6?0:2),r:(Math.random()-.5)*.5};
+  }
+  function size(){
+    var dpr=Math.min(window.devicePixelRatio||1,2); W=innerWidth; H=innerHeight;
+    cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr); ctx.setTransform(dpr,0,0,dpr,0,0);
+    var n=Math.max(14,Math.min(44,Math.round(W*H/32000)));
+    while(P.length<n) P.push(mk(true)); P.length=n;
+  }
+  function draw(){
+    t+=.016; ctx.clearRect(0,0,W,H);
+    var i,j,p,px=[],dx,dy,d,c;
+    for(i=0;i<P.length;i++){ p=P[i]; if(!reduce) p.y-=p.v; if(p.y<-40){ P[i]=p=mk(false); } px[i]=p.x+Math.sin(t*.6+p.ph)*14+mx*p.s*.9; }
+    ctx.lineWidth=1; c=pal[0];
+    for(i=0;i<P.length;i++) for(j=i+1;j<P.length;j++){
+      dx=px[i]-px[j]; dy=P[i].y-P[j].y; d=dx*dx+dy*dy;
+      if(d<19600){ ctx.strokeStyle='rgba('+c[0]+','+c[1]+','+c[2]+','+(0.14*(1-d/19600)).toFixed(3)+')'; ctx.beginPath(); ctx.moveTo(px[i],P[i].y); ctx.lineTo(px[j],P[j].y); ctx.stroke(); }
+    }
+    ctx.textAlign='center'; ctx.textBaseline='middle';
+    for(i=0;i<P.length;i++){
+      p=P[i]; c=pal[p.ci];
+      ctx.save(); ctx.translate(px[i],p.y); ctx.rotate(p.r+Math.sin(t*.4+p.ph)*.08);
+      ctx.font='italic '+Math.round(p.s)+'px "Newsreader","Cambria Math","Times New Roman",serif';
+      ctx.fillStyle='rgba('+c[0]+','+c[1]+','+c[2]+','+p.a.toFixed(3)+')'; ctx.fillText(p.g,0,0); ctx.restore();
+    }
+  }
+  function loop(){
+    requestAnimationFrame(loop);
+    if(document.hidden||!home.classList.contains('active')) return;
+    if((k++%90)===0) readPalette();
+    draw();
+  }
+  window.addEventListener('resize',function(){ size(); if(reduce) draw(); });
+  window.addEventListener('pointermove',function(e){ mx=(e.clientX/(W||1)-.5); },{passive:true});
+  size(); readPalette();
+  if(reduce) draw(); else loop();
+})();
 </script>
 </body>
 </html>
